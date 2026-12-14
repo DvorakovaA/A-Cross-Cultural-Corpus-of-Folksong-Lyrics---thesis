@@ -1,0 +1,10 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+RBF_SVM,home_and_childhood,42,0.0,0.0,0.0,1.0,nature,0.6667
+RBF_SVM,marriage,46,0.12,0.0652,0.0845,0.9348,nature,0.5
+RBF_SVM,entertainment,106,0.1923,0.0943,0.1266,0.9057,nature,0.6038
+RBF_SVM,children,36,0.1579,0.1667,0.1622,0.8333,nature,0.75
+RBF_SVM,youth_life,143,0.425,0.1189,0.1858,0.8811,nature,0.6224
+RBF_SVM,songs about social relationships,80,0.6316,0.15,0.2424,0.85,nature,0.5875
+RBF_SVM,nature,76,0.1484,0.75,0.2478,0.25,marriage,0.0526
+RBF_SVM,work,80,0.3443,0.2625,0.2979,0.7375,nature,0.525
+RBF_SVM,worry,41,0.871,0.6585,0.75,0.3415,nature,0.1707

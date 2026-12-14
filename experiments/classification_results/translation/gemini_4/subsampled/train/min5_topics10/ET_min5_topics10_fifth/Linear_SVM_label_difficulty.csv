@@ -1,0 +1,10 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+Linear_SVM,children,36,0.0,0.0,0.0,1.0,songs about social relationships,0.5556
+Linear_SVM,marriage,46,0.0,0.0,0.0,1.0,entertainment,0.3478
+Linear_SVM,nature,76,1.0,0.0263,0.0513,0.9737,entertainment,0.3684
+Linear_SVM,home_and_childhood,42,0.1667,0.0476,0.0741,0.9524,youth_life,0.3333
+Linear_SVM,work,80,0.2364,0.1625,0.1926,0.8375,songs about social relationships,0.375
+Linear_SVM,youth_life,143,0.2769,0.2517,0.2637,0.7483,songs about social relationships,0.3217
+Linear_SVM,songs about social relationships,80,0.1909,0.525,0.28,0.475,entertainment,0.1875
+Linear_SVM,entertainment,106,0.224,0.3868,0.2837,0.6132,songs about social relationships,0.3585
+Linear_SVM,worry,41,0.4375,0.5122,0.4719,0.4878,youth_life,0.3415

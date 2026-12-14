@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+RBF_SVM,Lament_eosayong,44,0.0,0.0,0.0,1.0,Entertainment_children,0.7955
+RBF_SVM,Work_artisan,109,0.6,0.0275,0.0526,0.9725,Entertainment_children,0.7156
+RBF_SVM,Entertainment_children,34,0.0514,0.6471,0.0952,0.3529,Ritual_funeral,0.1176
+RBF_SVM,Lament_lament,87,0.2333,0.0805,0.1197,0.9195,Entertainment_children,0.6207
+RBF_SVM,Work_construction,69,0.4615,0.087,0.1463,0.913,Entertainment_children,0.4203
+RBF_SVM,etc_minstrel,36,0.1538,0.1667,0.16,0.8333,Entertainment_children,0.5556
+RBF_SVM,Work_agricultural,109,0.2308,0.1927,0.21,0.8073,Entertainment_children,0.6147
+RBF_SVM,Work_fishing,48,0.5294,0.1875,0.2769,0.8125,Entertainment_children,0.4583
+RBF_SVM,Ritual_funeral,88,0.4242,0.3182,0.3636,0.6818,Entertainment_children,0.5341
+RBF_SVM,Lullaby_lullaby,100,0.9118,0.31,0.4627,0.69,Entertainment_children,0.54

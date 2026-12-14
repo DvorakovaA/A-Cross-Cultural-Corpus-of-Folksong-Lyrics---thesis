@@ -1,0 +1,10 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+Linear_SVM,home_and_childhood,42,0.0,0.0,0.0,1.0,youth_life,0.7381
+Linear_SVM,work,80,0.0,0.0,0.0,1.0,youth_life,0.575
+Linear_SVM,nature,76,0.2222,0.0263,0.0471,0.9737,youth_life,0.5263
+Linear_SVM,songs about social relationships,80,0.1842,0.0875,0.1186,0.9125,youth_life,0.6875
+Linear_SVM,children,36,0.2143,0.0833,0.12,0.9167,youth_life,0.75
+Linear_SVM,entertainment,106,0.2075,0.1038,0.1384,0.8962,youth_life,0.6321
+Linear_SVM,marriage,46,0.225,0.3913,0.2857,0.6087,youth_life,0.3913
+Linear_SVM,youth_life,143,0.2257,0.6014,0.3282,0.3986,marriage,0.1538
+Linear_SVM,worry,41,0.36,0.6585,0.4655,0.3415,youth_life,0.2683

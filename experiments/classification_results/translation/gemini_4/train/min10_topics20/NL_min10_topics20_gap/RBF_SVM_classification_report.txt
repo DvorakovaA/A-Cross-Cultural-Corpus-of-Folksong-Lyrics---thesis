@@ -1,0 +1,97 @@
+Model: RBF_SVM
+
+Fold 1:
+               precision    recall  f1-score   support
+
+anti-marriage       0.03      0.10      0.04        10
+     birthday       1.00      0.07      0.12        15
+     children       0.92      0.04      0.07       298
+    christmas       0.03      0.40      0.06         5
+      lullaby       0.33      0.14      0.20         7
+  st_nicholas       0.53      0.73      0.62        11
+      wedding       0.20      0.82      0.33        97
+         work       0.00      0.00      0.00        27
+     work_sea       0.00      0.00      0.00        37
+ work_soldier       0.00      0.00      0.00        16
+
+     accuracy                           0.20       523
+    macro avg       0.30      0.23      0.14       523
+ weighted avg       0.61      0.20      0.12       523
+
+
+Fold 2:
+               precision    recall  f1-score   support
+
+anti-marriage       0.00      0.00      0.00        10
+     birthday       0.00      0.00      0.00        14
+     children       1.00      0.03      0.05       299
+    christmas       0.01      0.25      0.02         4
+      lullaby       0.00      0.00      0.00         7
+  st_nicholas       0.43      0.90      0.58        10
+      wedding       0.22      0.83      0.34        98
+         work       0.13      0.15      0.14        27
+     work_sea       0.00      0.00      0.00        38
+ work_soldier       0.00      0.00      0.00        15
+
+     accuracy                           0.20       522
+    macro avg       0.18      0.22      0.11       522
+ weighted avg       0.63      0.20      0.11       522
+
+
+Fold 3:
+               precision    recall  f1-score   support
+
+anti-marriage       0.00      0.00      0.00         9
+     birthday       1.00      0.07      0.12        15
+     children       1.00      0.03      0.05       298
+    christmas       0.04      0.60      0.08         5
+      lullaby       0.00      0.00      0.00         8
+  st_nicholas       0.54      0.70      0.61        10
+      wedding       0.22      0.87      0.35        98
+         work       0.12      0.19      0.15        26
+     work_sea       0.00      0.00      0.00        38
+ work_soldier       0.00      0.00      0.00        15
+
+     accuracy                           0.21       522
+    macro avg       0.29      0.25      0.14       522
+ weighted avg       0.66      0.21      0.12       522
+
+
+Fold 4:
+               precision    recall  f1-score   support
+
+anti-marriage       0.00      0.00      0.00         9
+     birthday       0.00      0.00      0.00        15
+     children       1.00      0.02      0.05       298
+    christmas       0.03      0.40      0.06         5
+      lullaby       0.00      0.00      0.00         8
+  st_nicholas       0.44      0.80      0.57        10
+      wedding       0.20      0.86      0.33        97
+         work       0.04      0.04      0.04        27
+     work_sea       0.00      0.00      0.00        37
+ work_soldier       0.00      0.00      0.00        16
+
+     accuracy                           0.19       522
+    macro avg       0.17      0.21      0.10       522
+ weighted avg       0.62      0.19      0.10       522
+
+
+Fold 5:
+               precision    recall  f1-score   support
+
+anti-marriage       0.00      0.00      0.00         9
+     birthday       0.00      0.00      0.00        15
+     children       1.00      0.03      0.05       298
+    christmas       0.03      0.40      0.06         5
+      lullaby       0.00      0.00      0.00         8
+  st_nicholas       0.43      0.90      0.58        10
+      wedding       0.21      0.84      0.33        97
+         work       0.12      0.15      0.14        27
+     work_sea       0.00      0.00      0.00        37
+ work_soldier       0.00      0.00      0.00        16
+
+     accuracy                           0.20       522
+    macro avg       0.18      0.23      0.12       522
+ weighted avg       0.62      0.20      0.11       522
+
+

@@ -1,0 +1,97 @@
+Model: Linear_SVM
+
+Fold 1:
+                         precision    recall  f1-score   support
+
+     business_and_civil       0.00      0.00      0.00        77
+               calendar       0.23      0.19      0.21        62
+                 carols       0.00      0.00      0.00        10
+               children       0.00      0.00      0.00        18
+entertainment_and_dance       0.26      0.06      0.10        83
+                   love       0.42      0.30      0.35        74
+               military       0.00      0.00      0.00        16
+            social_life       0.25      0.04      0.07        26
+                wedding       0.00      0.00      0.00        42
+           young_people       0.30      0.83      0.44       158
+
+               accuracy                           0.30       566
+              macro avg       0.15      0.14      0.12       566
+           weighted avg       0.21      0.30      0.21       566
+
+
+Fold 2:
+                         precision    recall  f1-score   support
+
+     business_and_civil       0.00      0.00      0.00        77
+               calendar       0.22      0.21      0.21        62
+                 carols       0.00      0.00      0.00        10
+               children       0.12      0.06      0.08        17
+entertainment_and_dance       0.12      0.05      0.07        83
+                   love       0.23      0.26      0.24        74
+               military       0.00      0.00      0.00        16
+            social_life       0.00      0.00      0.00        26
+                wedding       0.00      0.00      0.00        42
+           young_people       0.31      0.74      0.44       159
+
+               accuracy                           0.27       566
+              macro avg       0.10      0.13      0.10       566
+           weighted avg       0.16      0.27      0.19       566
+
+
+Fold 3:
+                         precision    recall  f1-score   support
+
+     business_and_civil       0.17      0.01      0.02        77
+               calendar       0.25      0.13      0.17        62
+                 carols       0.00      0.00      0.00        10
+               children       0.00      0.00      0.00        17
+entertainment_and_dance       0.08      0.01      0.02        83
+                   love       0.46      0.32      0.38        74
+               military       0.00      0.00      0.00        16
+            social_life       0.50      0.04      0.07        26
+                wedding       0.00      0.00      0.00        42
+           young_people       0.29      0.84      0.43       159
+
+               accuracy                           0.30       566
+              macro avg       0.18      0.14      0.11       566
+           weighted avg       0.23      0.30      0.20       566
+
+
+Fold 4:
+                         precision    recall  f1-score   support
+
+     business_and_civil       0.18      0.03      0.05        77
+               calendar       0.31      0.18      0.23        62
+                 carols       0.00      0.00      0.00         9
+               children       0.50      0.17      0.25        18
+entertainment_and_dance       0.17      0.09      0.11        82
+                   love       0.31      0.34      0.32        74
+               military       0.00      0.00      0.00        17
+            social_life       0.25      0.04      0.07        26
+                wedding       0.00      0.00      0.00        42
+           young_people       0.31      0.75      0.44       159
+
+               accuracy                           0.30       566
+              macro avg       0.20      0.16      0.15       566
+           weighted avg       0.24      0.30      0.22       566
+
+
+Fold 5:
+                         precision    recall  f1-score   support
+
+     business_and_civil       0.00      0.00      0.00        77
+               calendar       0.30      0.19      0.24        62
+                 carols       0.00      0.00      0.00        10
+               children       0.00      0.00      0.00        18
+entertainment_and_dance       0.19      0.18      0.18        83
+                   love       0.48      0.30      0.37        73
+               military       0.00      0.00      0.00        16
+            social_life       0.40      0.08      0.13        25
+                wedding       0.00      0.00      0.00        42
+           young_people       0.30      0.74      0.42       159
+
+               accuracy                           0.30       565
+              macro avg       0.17      0.15      0.13       565
+           weighted avg       0.22      0.30      0.23       565
+
+

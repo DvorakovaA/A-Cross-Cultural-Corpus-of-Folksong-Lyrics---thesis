@@ -1,0 +1,3 @@
+model,cv_macro_f1_mean,cv_macro_f1_std,cv_weighted_f1_mean,cv_n_pca_components_mean
+RBF_SVM,0.2019,0.0144,0.2165,26.4
+Linear_SVM,0.2259,0.0165,0.2573,26.4

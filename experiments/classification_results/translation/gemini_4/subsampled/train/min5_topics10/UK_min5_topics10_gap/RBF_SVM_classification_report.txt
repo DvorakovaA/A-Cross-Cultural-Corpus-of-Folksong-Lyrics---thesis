@@ -1,0 +1,97 @@
+Model: RBF_SVM
+
+Fold 1:
+                            precision    recall  f1-score   support
+
+    Calendar-ritual_Summer       0.14      0.08      0.10        38
+    Calendar-ritual_spring       0.00      0.00      0.00        55
+    Calendar-ritual_winter       0.18      0.09      0.12        43
+     Family-ritual_wedding       0.00      0.00      0.00        51
+         Non-ritual_Ballad       0.33      0.33      0.33        60
+       Non-ritual_Humorous       0.06      0.35      0.10        17
+        Non-ritual_Lyrical       0.11      0.03      0.05        31
+        Non-ritual_Romance       0.04      0.50      0.07         6
+Non-ritual_Social-domestic       0.13      0.43      0.20         7
+         children_children       0.00      0.00      0.00         9
+
+                  accuracy                           0.13       317
+                 macro avg       0.10      0.18      0.10       317
+              weighted avg       0.12      0.13      0.11       317
+
+
+Fold 2:
+                            precision    recall  f1-score   support
+
+    Calendar-ritual_Summer       0.18      0.16      0.17        38
+    Calendar-ritual_spring       0.00      0.00      0.00        55
+    Calendar-ritual_winter       0.25      0.09      0.14        43
+     Family-ritual_wedding       0.09      0.02      0.03        51
+         Non-ritual_Ballad       0.38      0.23      0.29        60
+       Non-ritual_Humorous       0.07      0.47      0.12        17
+        Non-ritual_Lyrical       0.00      0.00      0.00        31
+        Non-ritual_Romance       0.07      0.50      0.12         6
+Non-ritual_Social-domestic       0.03      0.14      0.05         7
+         children_children       0.00      0.00      0.00         9
+
+                  accuracy                           0.12       317
+                 macro avg       0.11      0.16      0.09       317
+              weighted avg       0.15      0.12      0.11       317
+
+
+Fold 3:
+                            precision    recall  f1-score   support
+
+    Calendar-ritual_Summer       0.22      0.13      0.16        39
+    Calendar-ritual_spring       0.24      0.09      0.13        54
+    Calendar-ritual_winter       0.30      0.21      0.25        43
+     Family-ritual_wedding       0.24      0.45      0.31        51
+         Non-ritual_Ballad       0.41      0.25      0.31        60
+       Non-ritual_Humorous       0.00      0.00      0.00        17
+        Non-ritual_Lyrical       0.00      0.00      0.00        31
+        Non-ritual_Romance       0.03      0.40      0.05         5
+Non-ritual_Social-domestic       0.07      0.25      0.11         8
+         children_children       0.40      0.22      0.29         9
+
+                  accuracy                           0.20       317
+                 macro avg       0.19      0.20      0.16       317
+              weighted avg       0.24      0.20      0.20       317
+
+
+Fold 4:
+                            precision    recall  f1-score   support
+
+    Calendar-ritual_Summer       0.20      0.08      0.11        38
+    Calendar-ritual_spring       0.06      0.02      0.03        55
+    Calendar-ritual_winter       0.44      0.09      0.15        44
+     Family-ritual_wedding       0.25      0.50      0.33        52
+         Non-ritual_Ballad       0.32      0.23      0.27        60
+       Non-ritual_Humorous       0.00      0.00      0.00        16
+        Non-ritual_Lyrical       0.25      0.03      0.06        31
+        Non-ritual_Romance       0.02      0.20      0.04         5
+Non-ritual_Social-domestic       0.08      0.62      0.15         8
+         children_children       0.33      0.50      0.40         8
+
+                  accuracy                           0.19       317
+                 macro avg       0.20      0.23      0.15       317
+              weighted avg       0.23      0.19      0.16       317
+
+
+Fold 5:
+                            precision    recall  f1-score   support
+
+    Calendar-ritual_Summer       0.17      0.16      0.16        38
+    Calendar-ritual_spring       0.00      0.00      0.00        55
+    Calendar-ritual_winter       0.23      0.25      0.24        44
+     Family-ritual_wedding       0.29      0.56      0.38        52
+         Non-ritual_Ballad       0.23      0.10      0.14        60
+       Non-ritual_Humorous       0.00      0.00      0.00        16
+        Non-ritual_Lyrical       0.00      0.00      0.00        31
+        Non-ritual_Romance       0.03      0.40      0.06         5
+Non-ritual_Social-domestic       0.02      0.12      0.04         8
+         children_children       0.67      0.25      0.36         8
+
+                  accuracy                           0.18       317
+                 macro avg       0.16      0.18      0.14       317
+              weighted avg       0.16      0.18      0.15       317
+
+

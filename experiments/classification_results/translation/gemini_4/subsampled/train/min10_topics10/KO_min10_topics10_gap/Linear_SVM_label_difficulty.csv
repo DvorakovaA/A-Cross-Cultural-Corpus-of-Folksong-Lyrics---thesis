@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+Linear_SVM,Entertainment_children,34,0.0,0.0,0.0,1.0,Work_agricultural,0.8824
+Linear_SVM,Lament_eosayong,44,0.0,0.0,0.0,1.0,Work_agricultural,0.6136
+Linear_SVM,Work_fishing,48,0.0,0.0,0.0,1.0,Work_agricultural,0.5
+Linear_SVM,Ritual_funeral,88,0.25,0.0114,0.0217,0.9886,Work_agricultural,0.7159
+Linear_SVM,Work_construction,69,1.0,0.0145,0.0286,0.9855,Work_agricultural,0.5797
+Linear_SVM,Lament_lament,87,0.32,0.1839,0.2336,0.8161,Work_agricultural,0.6897
+Linear_SVM,etc_minstrel,36,0.25,0.2222,0.2353,0.7778,Work_agricultural,0.5278
+Linear_SVM,Work_agricultural,109,0.178,0.7431,0.2872,0.2569,Lullaby_lullaby,0.1101
+Linear_SVM,Lullaby_lullaby,100,0.3704,0.3,0.3315,0.7,Work_agricultural,0.52
+Linear_SVM,Work_artisan,109,0.3465,0.3211,0.3333,0.6789,Work_agricultural,0.5413
