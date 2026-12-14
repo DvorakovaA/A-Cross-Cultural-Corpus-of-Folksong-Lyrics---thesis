@@ -1,0 +1,15 @@
+Cohen's kappa for overallRating: 0.3636
+Ratings 1: [5, 4, 5, 4, 5, 4, 5, 5, 4, 5, 4, 4, 5, 5]
+Ratings 2: [5, 5, 5, 5, 5, 4, 5, 5, 4, 5, 5, 5, 5, 5]
+Difference in ratings: [0, -1, 0, -1, 0, 0, 0, 0, 0, 0, -1, -1, 0, 0]
+Mean difference in ratings: 0.2857142857142857
+
+Cohen's kappa for hallucination: 0.0000
+Hallucination 1: ['no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no', 'no']
+Hallucination 2: ['no', 'no', 'no', 'no', 'no', 'yes', 'no', 'no', 'yes', 'no', 'yes', 'no', 'no', 'no']
+
+Mean Cohen's kappa for word-level labels: 0.4976
+Kappa for word-level labels per song: [0.42799999999999994, 0.6781563126252506, 0.836867862969005, 0.6384039900249376, 0.30000000000000004, 0.2955974842767296, 0.375, 0.5294117647058824, 0.48908296943231444, 0.16888888888888887, 0.4431418522860492, 0.5376344086021505, 0.5092936802973977, 0.7375]
+Mean accuracy for important word-level labels: 0.9872
+Mean Cohen's kappa for important word-level labels: 0.7132
+Kappa for important word-level labels per song: [0.0, -0.015748031496062964, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0]

@@ -60,16 +60,16 @@ from collections import Counter
 
 
 __version__ = "0.0.2"
-__author__ = {"0.0.1" : "XXXX-3 XXXX-4 XXXX-5", 
-              "0.0.2" : "XXXX-1 XXXX-2"}
+__author__ = {"0.0.1" : "Jan Hajic jr.", 
+              "0.0.2" : "Anna Dvorakova"}
 
 
 JSONS_MAP = {
-    'cs': 'folksong_mt_czech_XXXX-10.json',
-    'et': 'folksong_mt_estonian_XXXX-6.json',
-    'ko': 'folksong_mt_korean_XXXX-12.json',
-    'nl': 'folksong_mt_dutch_XXXX-7.json',
-    'uk': 'folksong_mt_ukrainian_XXXX-11.json'
+     'cs': 'folksong_mt_czech_OV.json',
+     'et': 'folksong_mt_estonian_AA.json',
+     'ko': 'folksong_mt_korean_DH.json',
+     'nl': 'folksong_mt_dutch_PvK.json',
+     'uk': 'folksong_mt_ukrainian_IL.json'
 }
 
 DUPLICATE_SONGS_MAP = {
@@ -228,7 +228,8 @@ def main(args):
     for l, evaluations in evaluations_per_language.items():
         mean_overall_rating, mean_correctness, mean_importance, n_total_words, self_agreement, hallucinations, unusual_language = evaluate_language(evaluations, l, plots_dir=args.plot_dir)
         report_language_evaluation(l, mean_overall_rating, mean_correctness, mean_importance, n_total_words, hallucinations, unusual_language, self_agreement, results_file)
-    
+
+    """
     # Plot all languages together - overall score vs correctness
     plt.figure(figsize=(6, 5))
     shapes = {'cs': 'o', 'et': 's', 'ko': '^', 'nl': 'X', 'uk': 'D'}
@@ -350,7 +351,7 @@ def main(args):
     corr_rating_all, _ = spearmanr(all_correctness, all_ratings)
     logging.info('Spearman correlation correctness vs unusual language across all languages: {:.3f}'.format(corr_unusual_all))
     logging.info('Spearman correlation correctness vs overall rating across all languages: {:.3f}'.format(corr_rating_all))
-    
+    """
     
     _end_time = time.process_time()
     logging.info('evaluate_machine_translation.py done in {0:.3f} s'.format(_end_time - _start_time))

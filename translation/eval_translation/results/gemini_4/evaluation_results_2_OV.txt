@@ -1,0 +1,15 @@
+Machine Translation Evaluation Results
+
+Language: cs
+  File evaluated: folksong_mt_czech_2_OV.json
+  Mean overall rating: 4.53
+  Mean correctness: 0.99
+  Mean importance: 0.75
+  Total words evaluated: 764
+  Self-agreement of annotator: 0.92
+  Hallucinations: 0 out of 14 songs
+  Unusual language distribution:
+    barely: 6
+    none: 1
+    significantly: 7
+

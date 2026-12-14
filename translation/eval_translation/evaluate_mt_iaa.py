@@ -47,12 +47,12 @@ import numpy as np
 from sklearn.metrics import cohen_kappa_score
 
 iaa_pairs = {
-    'cs' : ('folksong_mt_czech_XXXX-9.json', 'folksong_mt_czech_XXXX-10.json'),
-    'uk' : ('folksong_mt_ukrainian_XXXX-8.json', 'folksong_mt_ukrainian_XXXX-11.json'),
+    #'cs' : ('folksong_mt_czech_2_OV.json', 'folksong_mt_czech_2_SU.json'),
+    'uk' : ('folksong_mt_ukrainian_IL.json', 'folksong_mt_ukrainian_MA.json'),
 }
 
 __version__ = "0.0.1"
-__author__ = {"0.0.1" : "XXXX-1 XXXX-2"}
+__author__ = {"0.0.1" : "Anna Dvorakova"}
 
 DUPLICATE_SONGS_MAP = {
     'cs': [4, 14],
@@ -149,7 +149,8 @@ def main(args):
         mean_kappa_words_important = np.mean(kappa_words_important) if kappa_words_important else 0
         logging.info(f"Language: {l}")
         # Save the results to a file
-        with open(os.path.join(args.output_dir, f'iaa_{l}_{pair[0][-7:-5]}_{pair[1][-7:-5]}.txt'), 'w', encoding='utf-8') as f:
+        #with open(os.path.join(args.output_dir, f'iaa_{l}_{pair[0][-7:-5]}_{pair[1][-7:-5]}.txt'), 'w', encoding='utf-8') as f:
+        with open(os.path.join(args.output_dir, f'iaa_uk_IL_MA.txt'), 'w', encoding='utf-8') as f:
             f.write(f"Cohen's kappa for overallRating: {kappa_rating:.4f}\n")
             f.write(f"Ratings 1: {ratings1}\n")
             f.write(f"Ratings 2: {ratings2}\n")
@@ -181,6 +182,4 @@ if __name__ == '__main__':
     if args.verbose:
         logging.basicConfig(format='%(levelname)s: %(message)s', level=logging.INFO)
 
-    #print(cohen_kappa_score(['correct', 'correct'], ['correct', 'correct']))
-    #print(cohen_kappa_score(['wrong', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'wrong', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct'], ['correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct', 'correct']))
     main(args)

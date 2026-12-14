@@ -1,0 +1,3328 @@
+{
+  "language": "Czech 2",
+  "exportedAt": "2026-12-09T18:02:00.062Z",
+  "evaluations": [
+    {
+      "textId": 1,
+      "title": "Má zlatá Ančička v komůrce spí, Honzíček, holeček připíjel jí",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Má",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatá",
+          "status": "correct"
+        },
+        {
+          "word": "Ančička",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "komůrce",
+          "status": "correct"
+        },
+        {
+          "word": "spí,",
+          "status": "correct"
+        },
+        {
+          "word": "Honzíček",
+          "status": "correct"
+        },
+        {
+          "word": "holeček",
+          "status": "correct"
+        },
+        {
+          "word": "připíjel",
+          "status": "correct"
+        },
+        {
+          "word": "jí:",
+          "status": "correct"
+        },
+        {
+          "word": "Ančko",
+          "status": "correct"
+        },
+        {
+          "word": "mé",
+          "status": "not_important"
+        },
+        {
+          "word": "dítě!",
+          "status": "correct"
+        },
+        {
+          "word": "tu",
+          "status": "correct"
+        },
+        {
+          "word": "máte,",
+          "status": "correct"
+        },
+        {
+          "word": "píte",
+          "status": "correct"
+        },
+        {
+          "word": "moje",
+          "status": "correct"
+        },
+        {
+          "word": "zdraví!",
+          "status": "correct"
+        },
+        {
+          "word": "„Proč",
+          "status": "correct"
+        },
+        {
+          "word": "pak",
+          "status": "not_important"
+        },
+        {
+          "word": "bych",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "vaše",
+          "status": "correct"
+        },
+        {
+          "word": "zdraví",
+          "status": "correct"
+        },
+        {
+          "word": "pila?",
+          "status": "correct"
+        },
+        {
+          "word": "když",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "nejsem",
+          "status": "correct"
+        },
+        {
+          "word": "žádná",
+          "status": "not_important"
+        },
+        {
+          "word": "vaše",
+          "status": "correct"
+        },
+        {
+          "word": "milá:",
+          "status": "correct"
+        },
+        {
+          "word": "Honzíčku",
+          "status": "correct"
+        },
+        {
+          "word": "dítě,",
+          "status": "correct"
+        },
+        {
+          "word": "vy",
+          "status": "correct"
+        },
+        {
+          "word": "mě",
+          "status": "correct"
+        },
+        {
+          "word": "šidíte!“",
+          "status": "correct"
+        },
+        {
+          "word": "–",
+          "status": "not_important"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "pravila.",
+          "status": "correct"
+        },
+        {
+          "word": "Budeme",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "not_important"
+        },
+        {
+          "word": "soudit",
+          "status": "correct"
+        },
+        {
+          "word": "u",
+          "status": "not_important"
+        },
+        {
+          "word": "rychtáře,",
+          "status": "wrong"
+        },
+        {
+          "word": "u",
+          "status": "not_important"
+        },
+        {
+          "word": "toho,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "not_important"
+        },
+        {
+          "word": "bydlí",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "naší",
+          "status": "correct"
+        },
+        {
+          "word": "faře:",
+          "status": "correct"
+        },
+        {
+          "word": "on",
+          "status": "not_important"
+        },
+        {
+          "word": "veme",
+          "status": "correct"
+        },
+        {
+          "word": "štolu,",
+          "status": "correct"
+        },
+        {
+          "word": "sváže",
+          "status": "correct"
+        },
+        {
+          "word": "nás",
+          "status": "not_important"
+        },
+        {
+          "word": "spolu",
+          "status": "correct"
+        },
+        {
+          "word": "u",
+          "status": "not_important"
+        },
+        {
+          "word": "oltáře.",
+          "status": "correct"
+        },
+        {
+          "word": "Budeme",
+          "status": "not_important"
+        },
+        {
+          "word": "se",
+          "status": "not_important"
+        },
+        {
+          "word": "spolu",
+          "status": "correct"
+        },
+        {
+          "word": "milovali,",
+          "status": "correct"
+        },
+        {
+          "word": "ty",
+          "status": "not_important"
+        },
+        {
+          "word": "budeš",
+          "status": "not_important"
+        },
+        {
+          "word": "šít",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "kolíbati:",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "tak",
+          "status": "not_important"
+        },
+        {
+          "word": "vesele",
+          "status": "correct"
+        },
+        {
+          "word": "budem",
+          "status": "correct"
+        },
+        {
+          "word": "u",
+          "status": "not_important"
+        },
+        {
+          "word": "sebe",
+          "status": "not_important"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "do",
+          "status": "correct"
+        },
+        {
+          "word": "smrti.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 2,
+      "title": "Jaké to trápení mám smutný na zemi, bolí mě, bolí hlavička pro mé potěšení",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Jaké",
+          "status": "not_important"
+        },
+        {
+          "word": "to",
+          "status": "not_important"
+        },
+        {
+          "word": "trápení",
+          "status": "correct"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "smutný",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "zemi:",
+          "status": "correct"
+        },
+        {
+          "word": "bolí",
+          "status": "correct"
+        },
+        {
+          "word": "mě,",
+          "status": "not_important"
+        },
+        {
+          "word": "bolí",
+          "status": "correct"
+        },
+        {
+          "word": "hlavička",
+          "status": "correct"
+        },
+        {
+          "word": "pro",
+          "status": "correct"
+        },
+        {
+          "word": "mé",
+          "status": "correct"
+        },
+        {
+          "word": "potěšení!",
+          "status": "correct"
+        },
+        {
+          "word": "Teče",
+          "status": "correct"
+        },
+        {
+          "word": "voda,",
+          "status": "correct"
+        },
+        {
+          "word": "teče",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "ty",
+          "status": "not_important"
+        },
+        {
+          "word": "novy",
+          "status": "correct"
+        },
+        {
+          "word": "mlejny:",
+          "status": "correct"
+        },
+        {
+          "word": "což",
+          "status": "not_important"
+        },
+        {
+          "word": "je",
+          "status": "not_important"
+        },
+        {
+          "word": "těžko",
+          "status": "correct"
+        },
+        {
+          "word": "milovati,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "correct"
+        },
+        {
+          "word": "libosti",
+          "status": "correct"
+        },
+        {
+          "word": "není!",
+          "status": "correct"
+        },
+        {
+          "word": "Co",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "correct"
+        },
+        {
+          "word": "libosti",
+          "status": "correct"
+        },
+        {
+          "word": "bylo,",
+          "status": "correct"
+        },
+        {
+          "word": "to",
+          "status": "not_important"
+        },
+        {
+          "word": "mě",
+          "status": "correct"
+        },
+        {
+          "word": "opustilo;",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "dalekých",
+          "status": "correct"
+        },
+        {
+          "word": "širých",
+          "status": "correct"
+        },
+        {
+          "word": "krajinách",
+          "status": "correct"
+        },
+        {
+          "word": "mne",
+          "status": "correct"
+        },
+        {
+          "word": "je",
+          "status": "not_important"
+        },
+        {
+          "word": "zanechalo.",
+          "status": "correct"
+        },
+        {
+          "word": "Chodil",
+          "status": "correct"
+        },
+        {
+          "word": "jsem",
+          "status": "correct"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "horách",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "correct"
+        },
+        {
+          "word": "dalekých",
+          "status": "correct"
+        },
+        {
+          "word": "krajinách,",
+          "status": "correct"
+        },
+        {
+          "word": "všude",
+          "status": "correct"
+        },
+        {
+          "word": "volal",
+          "status": "correct"
+        },
+        {
+          "word": "jsem:",
+          "status": "not_important"
+        },
+        {
+          "word": "Má",
+          "status": "not_important"
+        },
+        {
+          "word": "milá!",
+          "status": "correct"
+        },
+        {
+          "word": "kam",
+          "status": "correct"
+        },
+        {
+          "word": "jsi",
+          "status": "not_important"
+        },
+        {
+          "word": "se",
+          "status": "not_important"
+        },
+        {
+          "word": "poděla?",
+          "status": "correct"
+        },
+        {
+          "word": "Přijdu",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "correct"
+        },
+        {
+          "word": "tu",
+          "status": "not_important"
+        },
+        {
+          "word": "krajinu,",
+          "status": "correct"
+        },
+        {
+          "word": "slyšel",
+          "status": "correct"
+        },
+        {
+          "word": "jsem",
+          "status": "not_important"
+        },
+        {
+          "word": "novinu,",
+          "status": "correct"
+        },
+        {
+          "word": "že",
+          "status": "not_important"
+        },
+        {
+          "word": "moje",
+          "status": "not_important"
+        },
+        {
+          "word": "milá",
+          "status": "correct"
+        },
+        {
+          "word": "zůstává",
+          "status": "correct"
+        },
+        {
+          "word": "zde",
+          "status": "correct"
+        },
+        {
+          "word": "tuto",
+          "status": "correct"
+        },
+        {
+          "word": "hodinu.",
+          "status": "correct"
+        },
+        {
+          "word": "Andulko",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "milá!",
+          "status": "correct"
+        },
+        {
+          "word": "jsi-li",
+          "status": "correct"
+        },
+        {
+          "word": "tak",
+          "status": "not_important"
+        },
+        {
+          "word": "upřímná,",
+          "status": "correct"
+        },
+        {
+          "word": "vyjdi",
+          "status": "correct"
+        },
+        {
+          "word": "ty",
+          "status": "not_important"
+        },
+        {
+          "word": "ven",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "not_important"
+        },
+        {
+          "word": "slovíčko,",
+          "status": "not_important"
+        },
+        {
+          "word": "tvůj",
+          "status": "not_important"
+        },
+        {
+          "word": "milej",
+          "status": "correct"
+        },
+        {
+          "word": "tě",
+          "status": "not_important"
+        },
+        {
+          "word": "volá!",
+          "status": "correct"
+        },
+        {
+          "word": "Tuším,",
+          "status": "correct"
+        },
+        {
+          "word": "tuším,",
+          "status": "correct"
+        },
+        {
+          "word": "tuším,",
+          "status": "correct"
+        },
+        {
+          "word": "že",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "odtud",
+          "status": "correct"
+        },
+        {
+          "word": "musím:",
+          "status": "correct"
+        },
+        {
+          "word": "kterou",
+          "status": "correct"
+        },
+        {
+          "word": "jsem",
+          "status": "correct"
+        },
+        {
+          "word": "pannu",
+          "status": "correct"
+        },
+        {
+          "word": "miloval,",
+          "status": "correct"
+        },
+        {
+          "word": "tu",
+          "status": "not_important"
+        },
+        {
+          "word": "opustit",
+          "status": "correct"
+        },
+        {
+          "word": "musím.",
+          "status": "correct"
+        },
+        {
+          "word": "Snadno",
+          "status": "correct"
+        },
+        {
+          "word": "ji",
+          "status": "not_important"
+        },
+        {
+          "word": "opustím,",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "když",
+          "status": "correct"
+        },
+        {
+          "word": "jinou",
+          "status": "correct"
+        },
+        {
+          "word": "nemám,",
+          "status": "correct"
+        },
+        {
+          "word": "vyjdu",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "vršíček,",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "not_important"
+        },
+        {
+          "word": "jinou",
+          "status": "correct"
+        },
+        {
+          "word": "zavolám!",
+          "status": "correct"
+        },
+        {
+          "word": "Rybičky",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "hlubinách,",
+          "status": "correct"
+        },
+        {
+          "word": "ptáčkové",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "huštinách,",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "moje",
+          "status": "not_important"
+        },
+        {
+          "word": "zlaté",
+          "status": "correct"
+        },
+        {
+          "word": "panenky",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "hlubokých",
+          "status": "correct"
+        },
+        {
+          "word": "komorách.",
+          "status": "correct"
+        },
+        {
+          "word": "Kuřátka",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "not_important"
+        },
+        {
+          "word": "hůře,",
+          "status": "correct"
+        },
+        {
+          "word": "děvčátka",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "komoře:",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "vy",
+          "status": "not_important"
+        },
+        {
+          "word": "zlaté",
+          "status": "correct"
+        },
+        {
+          "word": "panímámy,",
+          "status": "correct"
+        },
+        {
+          "word": "otevřete",
+          "status": "correct"
+        },
+        {
+          "word": "dvéře!",
+          "status": "correct"
+        },
+        {
+          "word": "Dvéře",
+          "status": "correct"
+        },
+        {
+          "word": "jsou",
+          "status": "not_important"
+        },
+        {
+          "word": "zavřeny,",
+          "status": "correct"
+        },
+        {
+          "word": "stýblem",
+          "status": "correct"
+        },
+        {
+          "word": "zastrčeny,",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "ty",
+          "status": "not_important"
+        },
+        {
+          "word": "zlaté",
+          "status": "correct"
+        },
+        {
+          "word": "panímámy",
+          "status": "correct"
+        },
+        {
+          "word": "otevřít",
+          "status": "correct"
+        },
+        {
+          "word": "nechtějí.",
+          "status": "correct"
+        },
+        {
+          "word": "Ale",
+          "status": "not_important"
+        },
+        {
+          "word": "se",
+          "status": "not_important"
+        },
+        {
+          "word": "nestarám,",
+          "status": "correct"
+        },
+        {
+          "word": "výplatu",
+          "status": "wrong"
+        },
+        {
+          "word": "v",
+          "status": "not_important"
+        },
+        {
+          "word": "ruce",
+          "status": "not_important"
+        },
+        {
+          "word": "mám:",
+          "status": "correct"
+        },
+        {
+          "word": "jen",
+          "status": "not_important"
+        },
+        {
+          "word": "mi",
+          "status": "not_important"
+        },
+        {
+          "word": "nevěstu",
+          "status": "correct"
+        },
+        {
+          "word": "vydejte,",
+          "status": "correct"
+        },
+        {
+          "word": "dobře",
+          "status": "correct"
+        },
+        {
+          "word": "zaplatím",
+          "status": "correct"
+        },
+        {
+          "word": "vám.",
+          "status": "not_important"
+        },
+        {
+          "word": "Jsem",
+          "status": "not_important"
+        },
+        {
+          "word": "družba",
+          "status": "correct"
+        },
+        {
+          "word": "zjednaný,",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "not_important"
+        },
+        {
+          "word": "vám",
+          "status": "not_important"
+        },
+        {
+          "word": "posel",
+          "status": "correct"
+        },
+        {
+          "word": "vyslaný,",
+          "status": "correct"
+        },
+        {
+          "word": "chci",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "not_important"
+        },
+        {
+          "word": "nevěstu",
+          "status": "correct"
+        },
+        {
+          "word": "vyplatit",
+          "status": "wrong"
+        },
+        {
+          "word": "tvrdými",
+          "status": "correct"
+        },
+        {
+          "word": "tolary.",
+          "status": "correct"
+        },
+        {
+          "word": "Dvéře",
+          "status": "correct"
+        },
+        {
+          "word": "otevřete,",
+          "status": "correct"
+        },
+        {
+          "word": "nevěstu",
+          "status": "correct"
+        },
+        {
+          "word": "vydejte,",
+          "status": "correct"
+        },
+        {
+          "word": "ať",
+          "status": "not_important"
+        },
+        {
+          "word": "ji",
+          "status": "not_important"
+        },
+        {
+          "word": "odevzdám",
+          "status": "correct"
+        },
+        {
+          "word": "ženichu,",
+          "status": "correct"
+        },
+        {
+          "word": "víc",
+          "status": "correct"
+        },
+        {
+          "word": "neprodlívejte.",
+          "status": "correct"
+        },
+        {
+          "word": "Nevěsto,",
+          "status": "correct"
+        },
+        {
+          "word": "pojďte",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "not_important"
+        },
+        {
+          "word": "nám,",
+          "status": "not_important"
+        },
+        {
+          "word": "ať",
+          "status": "not_important"
+        },
+        {
+          "word": "vás",
+          "status": "correct"
+        },
+        {
+          "word": "ženichu",
+          "status": "correct"
+        },
+        {
+          "word": "dám:",
+          "status": "correct"
+        },
+        {
+          "word": "už",
+          "status": "not_important"
+        },
+        {
+          "word": "žádný",
+          "status": "correct"
+        },
+        {
+          "word": "vás",
+          "status": "correct"
+        },
+        {
+          "word": "nerozvede,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "not_important"
+        },
+        {
+          "word": "někdy",
+          "status": "correct"
+        },
+        {
+          "word": "pán",
+          "status": "correct"
+        },
+        {
+          "word": "Bůh",
+          "status": "correct"
+        },
+        {
+          "word": "sám.",
+          "status": "not_important"
+        },
+        {
+          "word": "Už",
+          "status": "correct"
+        },
+        {
+          "word": "vás",
+          "status": "not_important"
+        },
+        {
+          "word": "nerozvede,",
+          "status": "correct"
+        },
+        {
+          "word": "ani",
+          "status": "not_important"
+        },
+        {
+          "word": "nerozloučí,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "smrtelné",
+          "status": "correct"
+        },
+        {
+          "word": "posteli",
+          "status": "correct"
+        },
+        {
+          "word": "pán",
+          "status": "correct"
+        },
+        {
+          "word": "Bůh",
+          "status": "correct"
+        },
+        {
+          "word": "všemohoucí.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 3,
+      "title": "Och tatíčku, vstávejte, och můj tatíčku, z hrobu vstávejte",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Och",
+          "status": "not_important"
+        },
+        {
+          "word": "tatíčku,",
+          "status": "correct"
+        },
+        {
+          "word": "vstávejte!",
+          "status": "correct"
+        },
+        {
+          "word": "och",
+          "status": "not_important"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "tatíčku!",
+          "status": "correct"
+        },
+        {
+          "word": "z",
+          "status": "correct"
+        },
+        {
+          "word": "hrobu",
+          "status": "correct"
+        },
+        {
+          "word": "vstávejte,",
+          "status": "correct"
+        },
+        {
+          "word": "požehnání",
+          "status": "correct"
+        },
+        {
+          "word": "nám",
+          "status": "not_important"
+        },
+        {
+          "word": "dejte.",
+          "status": "correct"
+        },
+        {
+          "word": "Och",
+          "status": "not_important"
+        },
+        {
+          "word": "mamičko,",
+          "status": "correct"
+        },
+        {
+          "word": "vstávejte!",
+          "status": "correct"
+        },
+        {
+          "word": "och",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "mamičko!",
+          "status": "correct"
+        },
+        {
+          "word": "z",
+          "status": "correct"
+        },
+        {
+          "word": "hrobu",
+          "status": "correct"
+        },
+        {
+          "word": "vstávejte,",
+          "status": "correct"
+        },
+        {
+          "word": "požehnání",
+          "status": "correct"
+        },
+        {
+          "word": "nám",
+          "status": "not_important"
+        },
+        {
+          "word": "dejte.",
+          "status": "correct"
+        },
+        {
+          "word": "„Dcero,",
+          "status": "correct"
+        },
+        {
+          "word": "dcero,",
+          "status": "correct"
+        },
+        {
+          "word": "nevolej!",
+          "status": "correct"
+        },
+        {
+          "word": "och",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "dcero!",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "not_important"
+        },
+        {
+          "word": "ně",
+          "status": "not_important"
+        },
+        {
+          "word": "nevolej,",
+          "status": "correct"
+        },
+        {
+          "word": "těžkosti",
+          "status": "correct"
+        },
+        {
+          "word": "mi",
+          "status": "not_important"
+        },
+        {
+          "word": "nedělej.",
+          "status": "correct"
+        },
+        {
+          "word": "Jsem",
+          "status": "correct"
+        },
+        {
+          "word": "od",
+          "status": "not_important"
+        },
+        {
+          "word": "tebe",
+          "status": "not_important"
+        },
+        {
+          "word": "daleko,",
+          "status": "correct"
+        },
+        {
+          "word": "och",
+          "status": "not_important"
+        },
+        {
+          "word": "jsem",
+          "status": "not_important"
+        },
+        {
+          "word": "od",
+          "status": "not_important"
+        },
+        {
+          "word": "tebe",
+          "status": "not_important"
+        },
+        {
+          "word": "tuze",
+          "status": "correct"
+        },
+        {
+          "word": "daleko,",
+          "status": "correct"
+        },
+        {
+          "word": "ležím",
+          "status": "correct"
+        },
+        {
+          "word": "v",
+          "status": "correct"
+        },
+        {
+          "word": "hrobě",
+          "status": "correct"
+        },
+        {
+          "word": "hlyboko!“",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 4,
+      "title": "Já mám holubičku, můj zlatej Jeníčku, já mám holubičku, mám",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "none",
+      "comment": "",
+      "words": [
+        {
+          "word": "Já",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatej",
+          "status": "correct"
+        },
+        {
+          "word": "Jeníčku!",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "mám:",
+          "status": "correct"
+        },
+        {
+          "word": "přijď",
+          "status": "correct"
+        },
+        {
+          "word": "ke",
+          "status": "not_important"
+        },
+        {
+          "word": "mně,",
+          "status": "not_important"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "milý,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "den",
+          "status": "correct"
+        },
+        {
+          "word": "nachýlí,",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "ti",
+          "status": "not_important"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatej",
+          "status": "correct"
+        },
+        {
+          "word": "Jeníčku!",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "ti",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku",
+          "status": "correct"
+        },
+        {
+          "word": "dám.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 5,
+      "title": "Co jsem se nažala, snopů navázala na tom našem dvoře, ičko musím jíti",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "Co",
+          "status": "not_important"
+        },
+        {
+          "word": "jsem",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "nažála,",
+          "status": "correct"
+        },
+        {
+          "word": "snopů",
+          "status": "correct"
+        },
+        {
+          "word": "navázala",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "tom",
+          "status": "not_important"
+        },
+        {
+          "word": "našem",
+          "status": "correct"
+        },
+        {
+          "word": "dvoře:",
+          "status": "correct"
+        },
+        {
+          "word": "ičko",
+          "status": "correct"
+        },
+        {
+          "word": "muším",
+          "status": "correct"
+        },
+        {
+          "word": "jití,",
+          "status": "correct"
+        },
+        {
+          "word": "´šečko",
+          "status": "correct"
+        },
+        {
+          "word": "vopustiti",
+          "status": "correct"
+        },
+        {
+          "word": "–",
+          "status": "not_important"
+        },
+        {
+          "word": "to",
+          "status": "correct"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "nejvíc",
+          "status": "correct"
+        },
+        {
+          "word": "hoře!",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 6,
+      "title": "Až z toho Spáňova pudu, což já se vohlížet budu, vohlídnu se jednú, dvakrát",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Až",
+          "status": "correct"
+        },
+        {
+          "word": "z",
+          "status": "correct"
+        },
+        {
+          "word": "toho",
+          "status": "not_important"
+        },
+        {
+          "word": "Spáňova",
+          "status": "correct"
+        },
+        {
+          "word": "pudu,",
+          "status": "correct"
+        },
+        {
+          "word": "což",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "vohlížet",
+          "status": "correct"
+        },
+        {
+          "word": "budu:",
+          "status": "correct"
+        },
+        {
+          "word": "vohlídnu",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "jednu,",
+          "status": "correct"
+        },
+        {
+          "word": "dvakrát,",
+          "status": "correct"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "třetí",
+          "status": "correct"
+        },
+        {
+          "word": "už",
+          "status": "correct"
+        },
+        {
+          "word": "budu",
+          "status": "correct"
+        },
+        {
+          "word": "plakat.",
+          "status": "correct"
+        },
+        {
+          "word": "Má",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatá",
+          "status": "correct"
+        },
+        {
+          "word": "Spáňovská",
+          "status": "correct"
+        },
+        {
+          "word": "cesto,",
+          "status": "correct"
+        },
+        {
+          "word": "což",
+          "status": "not_important"
+        },
+        {
+          "word": "je",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "tobě",
+          "status": "correct"
+        },
+        {
+          "word": "teskno:",
+          "status": "correct"
+        },
+        {
+          "word": "ne",
+          "status": "correct"
+        },
+        {
+          "word": "tak",
+          "status": "not_important"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "tě,",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "correct"
+        },
+        {
+          "word": "cestičko,",
+          "status": "correct"
+        },
+        {
+          "word": "ako",
+          "status": "correct"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "tě,",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "hubičko!",
+          "status": "correct"
+        },
+        {
+          "word": "Mý",
+          "status": "not_important"
+        },
+        {
+          "word": "zlaty",
+          "status": "correct"
+        },
+        {
+          "word": "Spáňovsky",
+          "status": "correct"
+        },
+        {
+          "word": "hory,",
+          "status": "correct"
+        },
+        {
+          "word": "což",
+          "status": "not_important"
+        },
+        {
+          "word": "mě",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "hlavička",
+          "status": "correct"
+        },
+        {
+          "word": "bolí:",
+          "status": "correct"
+        },
+        {
+          "word": "bolí,",
+          "status": "correct"
+        },
+        {
+          "word": "bolí,",
+          "status": "correct"
+        },
+        {
+          "word": "pobolívá,",
+          "status": "correct"
+        },
+        {
+          "word": "že",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "chlapec",
+          "status": "correct"
+        },
+        {
+          "word": "vodpovídá.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 7,
+      "title": "Dycky lidi povídají",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "Dycky",
+          "status": "correct"
+        },
+        {
+          "word": "lidi",
+          "status": "correct"
+        },
+        {
+          "word": "povídají,",
+          "status": "correct"
+        },
+        {
+          "word": "že",
+          "status": "correct"
+        },
+        {
+          "word": "my",
+          "status": "not_important"
+        },
+        {
+          "word": "nic",
+          "status": "correct"
+        },
+        {
+          "word": "nemámy:",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "my",
+          "status": "correct"
+        },
+        {
+          "word": "mámy",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "ponebí",
+          "status": "correct"
+        },
+        {
+          "word": "půl",
+          "status": "correct"
+        },
+        {
+          "word": "votypky",
+          "status": "correct"
+        },
+        {
+          "word": "slámy!",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 8,
+      "title": "Ženo má, ženo má",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Ženo",
+          "status": "correct"
+        },
+        {
+          "word": "má,",
+          "status": "correct"
+        },
+        {
+          "word": "ženo",
+          "status": "correct"
+        },
+        {
+          "word": "má,",
+          "status": "correct"
+        },
+        {
+          "word": "ženo",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "maličká!",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "tebe",
+          "status": "correct"
+        },
+        {
+          "word": "radši",
+          "status": "correct"
+        },
+        {
+          "word": "mám,",
+          "status": "correct"
+        },
+        {
+          "word": "než",
+          "status": "correct"
+        },
+        {
+          "word": "husar",
+          "status": "correct"
+        },
+        {
+          "word": "koníčka.",
+          "status": "correct"
+        },
+        {
+          "word": "Husar",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "correct"
+        },
+        {
+          "word": "koníčka",
+          "status": "correct"
+        },
+        {
+          "word": "za",
+          "status": "correct"
+        },
+        {
+          "word": "dvě",
+          "status": "correct"
+        },
+        {
+          "word": "stě",
+          "status": "correct"
+        },
+        {
+          "word": "tolarů:",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "tebe,",
+          "status": "correct"
+        },
+        {
+          "word": "ženo",
+          "status": "correct"
+        },
+        {
+          "word": "má,",
+          "status": "correct"
+        },
+        {
+          "word": "zadarmo",
+          "status": "correct"
+        },
+        {
+          "word": "dostanu.",
+          "status": "correct"
+        },
+        {
+          "word": "Husar",
+          "status": "correct"
+        },
+        {
+          "word": "má",
+          "status": "correct"
+        },
+        {
+          "word": "koníčka",
+          "status": "correct"
+        },
+        {
+          "word": "pro",
+          "status": "correct"
+        },
+        {
+          "word": "to",
+          "status": "not_important"
+        },
+        {
+          "word": "své",
+          "status": "not_important"
+        },
+        {
+          "word": "jezdění:",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "tě,",
+          "status": "correct"
+        },
+        {
+          "word": "ženo",
+          "status": "correct"
+        },
+        {
+          "word": "má,",
+          "status": "correct"
+        },
+        {
+          "word": "pro",
+          "status": "correct"
+        },
+        {
+          "word": "své",
+          "status": "not_important"
+        },
+        {
+          "word": "potěšení.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 9,
+      "title": "Však nám tak nebude, až se oženíme",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Však",
+          "status": "not_important"
+        },
+        {
+          "word": "nám",
+          "status": "correct"
+        },
+        {
+          "word": "tak",
+          "status": "correct"
+        },
+        {
+          "word": "nebude,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "oženíme,",
+          "status": "correct"
+        },
+        {
+          "word": "však",
+          "status": "not_important"
+        },
+        {
+          "word": "nám",
+          "status": "correct"
+        },
+        {
+          "word": "tak",
+          "status": "correct"
+        },
+        {
+          "word": "nebude,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "vdáme.",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Dáme",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "not_important"
+        },
+        {
+          "word": "dělati",
+          "status": "correct"
+        },
+        {
+          "word": "vošatku",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "smetí,",
+          "status": "correct"
+        },
+        {
+          "word": "dáme",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "not_important"
+        },
+        {
+          "word": "dělati",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "ženu",
+          "status": "correct"
+        },
+        {
+          "word": "hůl.",
+          "status": "correct"
+        },
+        {
+          "word": "3.",
+          "status": "not_important"
+        },
+        {
+          "word": "Žena",
+          "status": "correct"
+        },
+        {
+          "word": "hůl",
+          "status": "correct"
+        },
+        {
+          "word": "vobrátí,",
+          "status": "correct"
+        },
+        {
+          "word": "mužovi",
+          "status": "correct"
+        },
+        {
+          "word": "namlátí,",
+          "status": "correct"
+        },
+        {
+          "word": "žena",
+          "status": "correct"
+        },
+        {
+          "word": "hůl",
+          "status": "correct"
+        },
+        {
+          "word": "vobrátí,",
+          "status": "correct"
+        },
+        {
+          "word": "mužovi",
+          "status": "correct"
+        },
+        {
+          "word": "dá",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 10,
+      "title": "Já mám holku pokornou",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Já",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "holku",
+          "status": "correct"
+        },
+        {
+          "word": "pokornou,",
+          "status": "correct"
+        },
+        {
+          "word": "ona",
+          "status": "not_important"
+        },
+        {
+          "word": "líhá",
+          "status": "correct"
+        },
+        {
+          "word": "pod",
+          "status": "correct"
+        },
+        {
+          "word": "kůlnou,",
+          "status": "correct"
+        },
+        {
+          "word": "koupil",
+          "status": "correct"
+        },
+        {
+          "word": "sem",
+          "status": "correct"
+        },
+        {
+          "word": "jí",
+          "status": "correct"
+        },
+        {
+          "word": "prsten,",
+          "status": "correct"
+        },
+        {
+          "word": "po",
+          "status": "correct"
+        },
+        {
+          "word": "prsteně",
+          "status": "correct"
+        },
+        {
+          "word": "postel,",
+          "status": "correct"
+        },
+        {
+          "word": "postýlku",
+          "status": "correct"
+        },
+        {
+          "word": "malovanou,",
+          "status": "correct"
+        },
+        {
+          "word": "aby",
+          "status": "correct"
+        },
+        {
+          "word": "líhala",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "mnou.",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Já",
+          "status": "correct"
+        },
+        {
+          "word": "bych",
+          "status": "correct"
+        },
+        {
+          "word": "s",
+          "status": "correct"
+        },
+        {
+          "word": "tebou",
+          "status": "correct"
+        },
+        {
+          "word": "líhala,",
+          "status": "correct"
+        },
+        {
+          "word": "jen",
+          "status": "not_important"
+        },
+        {
+          "word": "kdybych",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "nebála,",
+          "status": "correct"
+        },
+        {
+          "word": "abys",
+          "status": "correct"
+        },
+        {
+          "word": "mě",
+          "status": "correct"
+        },
+        {
+          "word": "nepodved´,",
+          "status": "correct"
+        },
+        {
+          "word": "něco",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "nevyved´,",
+          "status": "correct"
+        },
+        {
+          "word": "jako",
+          "status": "correct"
+        },
+        {
+          "word": "minulou",
+          "status": "correct"
+        },
+        {
+          "word": "zimu",
+          "status": "correct"
+        },
+        {
+          "word": "roztrhals",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "peřinu",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 11,
+      "title": "Ach cestičko",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Ach",
+          "status": "not_important"
+        },
+        {
+          "word": "cestičko,",
+          "status": "correct"
+        },
+        {
+          "word": "cesto",
+          "status": "not_important"
+        },
+        {
+          "word": "ušlapaná,",
+          "status": "correct"
+        },
+        {
+          "word": "ach",
+          "status": "not_important"
+        },
+        {
+          "word": "cestičko",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "correct"
+        },
+        {
+          "word": "mý",
+          "status": "correct"
+        },
+        {
+          "word": "milý,",
+          "status": "correct"
+        },
+        {
+          "word": "dyž",
+          "status": "correct"
+        },
+        {
+          "word": "sem",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "correct"
+        },
+        {
+          "word": "vám",
+          "status": "correct"
+        },
+        {
+          "word": "chodíval,",
+          "status": "correct"
+        },
+        {
+          "word": "vaši",
+          "status": "not_important"
+        },
+        {
+          "word": "dceru",
+          "status": "correct"
+        },
+        {
+          "word": "chtíval,",
+          "status": "correct"
+        },
+        {
+          "word": "chodili",
+          "status": "correct"
+        },
+        {
+          "word": "k",
+          "status": "correct"
+        },
+        {
+          "word": "vám",
+          "status": "correct"
+        },
+        {
+          "word": "jiný.",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Škoda",
+          "status": "correct"
+        },
+        {
+          "word": "cesty,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "correct"
+        },
+        {
+          "word": "sem",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "not_important"
+        },
+        {
+          "word": "nachodil,",
+          "status": "correct"
+        },
+        {
+          "word": "škoda",
+          "status": "correct"
+        },
+        {
+          "word": "kroku",
+          "status": "correct"
+        },
+        {
+          "word": "jednoho,",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatá",
+          "status": "correct"
+        },
+        {
+          "word": "Nanynko,",
+          "status": "correct"
+        },
+        {
+          "word": "drahá",
+          "status": "correct"
+        },
+        {
+          "word": "holubinko,",
+          "status": "correct"
+        },
+        {
+          "word": "škoda",
+          "status": "correct"
+        },
+        {
+          "word": "věku",
+          "status": "correct"
+        },
+        {
+          "word": "mladého.",
+          "status": "correct"
+        },
+        {
+          "word": "3.",
+          "status": "not_important"
+        },
+        {
+          "word": "Dyby",
+          "status": "correct"
+        },
+        {
+          "word": "bylo",
+          "status": "correct"
+        },
+        {
+          "word": "na",
+          "status": "not_important"
+        },
+        {
+          "word": "tom",
+          "status": "not_important"
+        },
+        {
+          "word": "krásném",
+          "status": "correct"
+        },
+        {
+          "word": "nebi",
+          "status": "correct"
+        },
+        {
+          "word": "tolik",
+          "status": "not_important"
+        },
+        {
+          "word": "krásných",
+          "status": "correct"
+        },
+        {
+          "word": "hvězdiček,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "moje",
+          "status": "not_important"
+        },
+        {
+          "word": "milá,",
+          "status": "correct"
+        },
+        {
+          "word": "holka",
+          "status": "correct"
+        },
+        {
+          "word": "roztomilá,",
+          "status": "correct"
+        },
+        {
+          "word": "dala",
+          "status": "correct"
+        },
+        {
+          "word": "hubiček.",
+          "status": "correct"
+        },
+        {
+          "word": "4.",
+          "status": "not_important"
+        },
+        {
+          "word": "Dyby",
+          "status": "correct"
+        },
+        {
+          "word": "bylo",
+          "status": "not_important"
+        },
+        {
+          "word": "na",
+          "status": "correct"
+        },
+        {
+          "word": "celičkém",
+          "status": "correct"
+        },
+        {
+          "word": "světě",
+          "status": "correct"
+        },
+        {
+          "word": "tolik",
+          "status": "not_important"
+        },
+        {
+          "word": "krásných",
+          "status": "correct"
+        },
+        {
+          "word": "klášterů,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "moje",
+          "status": "not_important"
+        },
+        {
+          "word": "milá,",
+          "status": "correct"
+        },
+        {
+          "word": "holka",
+          "status": "correct"
+        },
+        {
+          "word": "roztomilá,",
+          "status": "correct"
+        },
+        {
+          "word": "dala",
+          "status": "correct"
+        },
+        {
+          "word": "noclehů.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 12,
+      "title": "Na zelenej louce",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Na",
+          "status": "correct"
+        },
+        {
+          "word": "zelenej",
+          "status": "correct"
+        },
+        {
+          "word": "louce",
+          "status": "correct"
+        },
+        {
+          "word": "travička",
+          "status": "correct"
+        },
+        {
+          "word": "zelená,",
+          "status": "correct"
+        },
+        {
+          "word": "pověz",
+          "status": "correct"
+        },
+        {
+          "word": "mi,",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "milá,",
+          "status": "correct"
+        },
+        {
+          "word": "pověz",
+          "status": "correct"
+        },
+        {
+          "word": "mi,",
+          "status": "not_important"
+        },
+        {
+          "word": "má",
+          "status": "not_important"
+        },
+        {
+          "word": "milá,",
+          "status": "correct"
+        },
+        {
+          "word": "s",
+          "status": "correct"
+        },
+        {
+          "word": "kýms",
+          "status": "correct"
+        },
+        {
+          "word": "včera",
+          "status": "correct"
+        },
+        {
+          "word": "seděla?",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Seděla",
+          "status": "correct"
+        },
+        {
+          "word": "sem",
+          "status": "correct"
+        },
+        {
+          "word": "s",
+          "status": "correct"
+        },
+        {
+          "word": "hochem,",
+          "status": "correct"
+        },
+        {
+          "word": "co",
+          "status": "correct"
+        },
+        {
+          "word": "bych",
+          "status": "correct"
+        },
+        {
+          "word": "zapírala,",
+          "status": "correct"
+        },
+        {
+          "word": "měsíček",
+          "status": "correct"
+        },
+        {
+          "word": "nesvítil,",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "ho",
+          "status": "correct"
+        },
+        {
+          "word": "nepoznala.",
+          "status": "correct"
+        },
+        {
+          "word": "3.",
+          "status": "not_important"
+        },
+        {
+          "word": "Měsíček",
+          "status": "correct"
+        },
+        {
+          "word": "nesvítil,",
+          "status": "correct"
+        },
+        {
+          "word": "svítily",
+          "status": "correct"
+        },
+        {
+          "word": "vězdičky,",
+          "status": "correct"
+        },
+        {
+          "word": "von",
+          "status": "not_important"
+        },
+        {
+          "word": "měl",
+          "status": "correct"
+        },
+        {
+          "word": "modrý",
+          "status": "correct"
+        },
+        {
+          "word": "voči",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "bledý",
+          "status": "correct"
+        },
+        {
+          "word": "tvářičky.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 13,
+      "title": "Náš táta mě pořád nutí (menuet)",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Náš",
+          "status": "not_important"
+        },
+        {
+          "word": "táta",
+          "status": "correct"
+        },
+        {
+          "word": "mě",
+          "status": "correct"
+        },
+        {
+          "word": "pořád",
+          "status": "not_important"
+        },
+        {
+          "word": "nutí:",
+          "status": "correct"
+        },
+        {
+          "word": "Franto,",
+          "status": "correct"
+        },
+        {
+          "word": "žeň",
+          "status": "correct"
+        },
+        {
+          "word": "se!",
+          "status": "correct"
+        },
+        {
+          "word": "A",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "nemám",
+          "status": "correct"
+        },
+        {
+          "word": "žádné",
+          "status": "not_important"
+        },
+        {
+          "word": "chuti,",
+          "status": "correct"
+        },
+        {
+          "word": "mně",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "nechce.",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Tátovi",
+          "status": "correct"
+        },
+        {
+          "word": "to",
+          "status": "not_important"
+        },
+        {
+          "word": "bylo",
+          "status": "correct"
+        },
+        {
+          "word": "lehce,",
+          "status": "correct"
+        },
+        {
+          "word": "vzal",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "correct"
+        },
+        {
+          "word": "mámu,",
+          "status": "correct"
+        },
+        {
+          "word": "a",
+          "status": "not_important"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "si",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "vzíti",
+          "status": "correct"
+        },
+        {
+          "word": "jinou,",
+          "status": "correct"
+        },
+        {
+          "word": "cizí",
+          "status": "correct"
+        },
+        {
+          "word": "pannu.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 14,
+      "title": "Já mám holubičku, můj zlatej Jeníčku, já mám holubičku, mám",
+      "overallRating": 4,
+      "hallucination": "no",
+      "unusualLanguage": "barely",
+      "comment": "",
+      "words": [
+        {
+          "word": "Já",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatej",
+          "status": "correct"
+        },
+        {
+          "word": "Jeníčku!",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "mám",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "mám:",
+          "status": "correct"
+        },
+        {
+          "word": "přijď",
+          "status": "correct"
+        },
+        {
+          "word": "ke",
+          "status": "not_important"
+        },
+        {
+          "word": "mně,",
+          "status": "not_important"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "milý,",
+          "status": "correct"
+        },
+        {
+          "word": "až",
+          "status": "correct"
+        },
+        {
+          "word": "se",
+          "status": "correct"
+        },
+        {
+          "word": "den",
+          "status": "correct"
+        },
+        {
+          "word": "nachýlí,",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "not_important"
+        },
+        {
+          "word": "ti",
+          "status": "not_important"
+        },
+        {
+          "word": "holubičku,",
+          "status": "correct"
+        },
+        {
+          "word": "můj",
+          "status": "not_important"
+        },
+        {
+          "word": "zlatej",
+          "status": "correct"
+        },
+        {
+          "word": "Jeníčku!",
+          "status": "correct"
+        },
+        {
+          "word": "já",
+          "status": "correct"
+        },
+        {
+          "word": "ti",
+          "status": "correct"
+        },
+        {
+          "word": "holubičku",
+          "status": "correct"
+        },
+        {
+          "word": "dám.",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "textId": 15,
+      "title": "Panímámo zlatá, otvírejte vrata",
+      "overallRating": 5,
+      "hallucination": "no",
+      "unusualLanguage": "significantly",
+      "comment": "",
+      "words": [
+        {
+          "word": "1.",
+          "status": "not_important"
+        },
+        {
+          "word": "Panímámo",
+          "status": "correct"
+        },
+        {
+          "word": "zlatá,",
+          "status": "correct"
+        },
+        {
+          "word": "otvírejte",
+          "status": "correct"
+        },
+        {
+          "word": "vrata,",
+          "status": "correct"
+        },
+        {
+          "word": "vedeme",
+          "status": "correct"
+        },
+        {
+          "word": "vám",
+          "status": "not_important"
+        },
+        {
+          "word": "nevěstičku",
+          "status": "correct"
+        },
+        {
+          "word": "ze",
+          "status": "correct"
+        },
+        {
+          "word": "samého",
+          "status": "not_important"
+        },
+        {
+          "word": "zlata.",
+          "status": "correct"
+        },
+        {
+          "word": "2.",
+          "status": "not_important"
+        },
+        {
+          "word": "Panímámo",
+          "status": "correct"
+        },
+        {
+          "word": "zlatá,",
+          "status": "correct"
+        },
+        {
+          "word": "otevřete",
+          "status": "correct"
+        },
+        {
+          "word": "síňku,",
+          "status": "correct"
+        },
+        {
+          "word": "vedeme",
+          "status": "correct"
+        },
+        {
+          "word": "vám",
+          "status": "not_important"
+        },
+        {
+          "word": "nevěstičku",
+          "status": "correct"
+        },
+        {
+          "word": "dobrou",
+          "status": "correct"
+        },
+        {
+          "word": "hospodyňku",
+          "status": "correct"
+        }
+      ]
+    }
+  ]
+}
