@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+Linear_SVM,Non-ritual_Romance,5,0.0,0.0,0.0,1.0,Calendar-ritual_Summer,0.4
+Linear_SVM,Non-ritual_Humorous,16,0.0,0.0,0.0,1.0,Calendar-ritual_Summer,0.4375
+Linear_SVM,Non-ritual_Social-domestic,8,0.0,0.0,0.0,1.0,Calendar-ritual_Summer,0.25
+Linear_SVM,Non-ritual_Lyrical,31,0.3095,0.4194,0.3562,0.5806,Non-ritual_Ballad,0.3871
+Linear_SVM,Calendar-ritual_Summer,38,0.3818,0.5526,0.4516,0.4474,Calendar-ritual_spring,0.1842
+Linear_SVM,Family-ritual_wedding,52,0.6667,0.3846,0.4878,0.6154,Calendar-ritual_spring,0.1346
+Linear_SVM,Non-ritual_Ballad,60,0.4583,0.55,0.5,0.45,Non-ritual_Lyrical,0.2
+Linear_SVM,Calendar-ritual_spring,55,0.5593,0.6,0.5789,0.4,Calendar-ritual_Summer,0.1091
+Linear_SVM,Calendar-ritual_winter,44,0.58,0.6591,0.617,0.3409,Calendar-ritual_spring,0.0909
+Linear_SVM,children_children,8,0.7143,0.625,0.6667,0.375,Calendar-ritual_winter,0.25

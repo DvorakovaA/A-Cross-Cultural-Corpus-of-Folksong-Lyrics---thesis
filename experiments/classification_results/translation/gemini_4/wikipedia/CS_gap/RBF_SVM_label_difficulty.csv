@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+RBF_SVM,entertainment_and_dance,83,0.2581,0.1928,0.2207,0.8072,love,0.2892
+RBF_SVM,military,16,0.1765,0.375,0.24,0.625,love,0.3125
+RBF_SVM,wedding,42,0.2703,0.2381,0.2532,0.7619,love,0.4048
+RBF_SVM,young_people,159,0.5,0.1761,0.2605,0.8239,love,0.4151
+RBF_SVM,social_life,25,0.2857,0.24,0.2609,0.76,love,0.24
+RBF_SVM,children,18,0.25,0.2778,0.2632,0.7222,entertainment_and_dance,0.2778
+RBF_SVM,carols,10,0.25,0.3,0.2727,0.7,calendar,0.5
+RBF_SVM,love,73,0.2056,0.5068,0.2925,0.4932,young_people,0.1781
+RBF_SVM,calendar,62,0.3962,0.3387,0.3652,0.6613,business_and_civil,0.1774
+RBF_SVM,business_and_civil,77,0.3778,0.4416,0.4072,0.5584,entertainment_and_dance,0.1818

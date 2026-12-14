@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+RBF_SVM,birthday,15,0.1746,0.7333,0.2821,0.2667,children,0.1333
+RBF_SVM,work,27,0.2927,0.4444,0.3529,0.5556,children,0.2222
+RBF_SVM,anti-marriage,9,1.0,0.2222,0.3636,0.7778,birthday,0.2222
+RBF_SVM,lullaby,8,0.3636,0.5,0.4211,0.5,birthday,0.125
+RBF_SVM,christmas,5,0.375,0.6,0.4615,0.4,children,0.2
+RBF_SVM,wedding,97,0.5443,0.4433,0.4886,0.5567,children,0.3093
+RBF_SVM,work_soldier,16,0.7273,0.5,0.5926,0.5,work_sea,0.1875
+RBF_SVM,work_sea,37,0.5333,0.8649,0.6598,0.1351,birthday,0.0541
+RBF_SVM,children,298,0.8077,0.6342,0.7105,0.3658,birthday,0.104
+RBF_SVM,st_nicholas,10,0.6923,0.9,0.7826,0.1,children,0.1

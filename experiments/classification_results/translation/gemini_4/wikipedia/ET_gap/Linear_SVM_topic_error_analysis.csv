@@ -1,0 +1,386 @@
+assigned_topic,topic_label,n_errors,most_confused_true,most_confused_pred,n_total,error_rate
+2213,2213_hunts_noose_gun_hunting,1,youth_life (1),entertainment (1),1,1.0
+2202,2202_medieval_antiquity_renaissance_darkness,2,youth_life (1),nature (1),2,1.0
+2193,2193_blade_prequels_sequel_2049,3,children (1),youth_life (2),3,1.0
+2182,2182_rebounds_warriors_curry_assists,1,nature (1),youth_life (1),1,1.0
+2167,2167_gnostic_gnosis_theology_religions,1,entertainment (1),marriage (1),1,1.0
+214,214_gemstones_gemstone_sapphires_sapphire,1,songs about social relationships (1),entertainment (1),1,1.0
+202,202_probation_misdemeanor_arrested_arrest,1,work (1),youth_life (1),1,1.0
+185,185_cathedrals_cathedral_arches_arched,1,children (1),entertainment (1),1,1.0
+147,147_cardiovascular_cardiomyopathy_cardiac_hypertension,1,home_and_childhood (1),youth_life (1),1,1.0
+138,138_foxes_coyotes_coyote_mammals,1,songs about social relationships (1),youth_life (1),1,1.0
+129,129_pol_communists_rouge_soviet,2,entertainment (1),songs about social relationships (1),2,1.0
+2152,2152_transit_commute_commuting_commuters,4,home_and_childhood (2),songs about social relationships (1),4,1.0
+2110,2110_alleged_bail_prosecution_arrested,1,work (1),youth_life (1),1,1.0
+2092,2092_bacon_pork_vegetarian_meat,1,songs about social relationships (1),youth_life (1),1,1.0
+2072,2072_dancer_dances_danced_dancing,1,nature (1),youth_life (1),1,1.0
+2069,2069_songs_song_singer_albums,1,songs about social relationships (1),youth_life (1),1,1.0
+2057,2057_streaming_premiere_tv_stream,1,songs about social relationships (1),youth_life (1),1,1.0
+2009,2009_livestock_cattle_veterinary_beef,2,home_and_childhood (1),work (1),2,1.0
+2004,2004_automata_cellular_cells_cell,2,work (2),entertainment (1),2,1.0
+1970,1970_triangles_angles_triangle_hypotenuse,1,nature (1),youth_life (1),1,1.0
+1968,1968_salmon_fishes_fish_sturgeon,5,songs about social relationships (2),work (3),5,1.0
+307,307_smith_prophets_revelations_revelation,3,work (2),youth_life (2),3,1.0
+306,306_medals_medal_commendation_gallantry,1,marriage (1),youth_life (1),1,1.0
+305,305_metalcore_thrash_deathcore_metal,1,work (1),youth_life (1),1,1.0
+290,290_daft_punk_techno_toured,1,nature (1),children (1),1,1.0
+275,275_thrones_novels_dragons_paperback,2,songs about social relationships (1),youth_life (2),2,1.0
+250,250_tick_ticks_burgdorferi_pathogens,1,entertainment (1),youth_life (1),1,1.0
+1962,1962_colors_coloring_colours_elections,1,youth_life (1),entertainment (1),1,1.0
+1943,1943_viper_dodge_vehicle_car,1,home_and_childhood (1),youth_life (1),1,1.0
+1942,1942_sentencing_unconstitutional_punishment_executions,1,home_and_childhood (1),youth_life (1),1,1.0
+1938,1938_saint_rosary_shrine_shrines,2,entertainment (1),children (2),2,1.0
+1937,1937_golf_golfer_golfers_handicaps,5,marriage (2),work (1),5,1.0
+1901,1901_sat_exams_exam_admissions,7,marriage (3),youth_life (3),7,1.0
+1892,1892_butterfly_bride_dagger_flowers,1,children (1),entertainment (1),1,1.0
+395,395_millennials_millennial_generations_generation,1,marriage (1),youth_life (1),1,1.0
+394,394_interrogation_interrogations_arrest_incrimination,1,nature (1),work (1),1,1.0
+392,392_nightmare_nightmares_elm_horror,2,work (2),youth_life (2),2,1.0
+386,386_poles_casualties_massacres_massacre,4,work (1),youth_life (4),4,1.0
+357,357_operatic_opera_soprano_operas,1,work (1),entertainment (1),1,1.0
+328,328_nicotine_tobacco_cigarettes_cigarette,1,children (1),youth_life (1),1,1.0
+310,310_protocols_protocol_packet_packets,1,entertainment (1),youth_life (1),1,1.0
+1876,1876_rage_albums_machine_band,1,marriage (1),youth_life (1),1,1.0
+1871,1871_burritos_tacos_salsa_tortillas,1,marriage (1),work (1),1,1.0
+1862,1862_quixotic_literature_chivalric_novel,1,entertainment (1),songs about social relationships (1),1,1.0
+1827,1827_ferns_fern_angiosperms_phylogenetic,1,work (1),youth_life (1),1,1.0
+1805,1805_actress_actresses_starred_portrayed,1,home_and_childhood (1),youth_life (1),1,1.0
+1802,1802_sentinel_islands_island_jungle,1,worry (1),entertainment (1),1,1.0
+1771,1771_pit_rap_song_remix,1,songs about social relationships (1),entertainment (1),1,1.0
+1769,1769_brave_browser_browsers_chrome,1,nature (1),youth_life (1),1,1.0
+1715,1715_tractors_tractor_deer_axles,1,songs about social relationships (1),youth_life (1),1,1.0
+493,493_zeppelin_stairway_concert_lyrics,2,home_and_childhood (1),marriage (1),2,1.0
+474,474_lightning_thunderstorm_thunderstorms_storms,2,worry (1),youth_life (1),2,1.0
+448,448_siblings_1963_assassinated_senator,2,youth_life (1),entertainment (1),2,1.0
+435,435_colors_colours_colour_magenta,2,marriage (1),nature (1),2,1.0
+1711,1711_thirty_seconds_tour_album,1,songs about social relationships (1),youth_life (1),1,1.0
+1704,1704_gypsy_disorder_seizure_investigators,1,children (1),nature (1),1,1.0
+1684,1684_roguelikes_roguelike_rogue_gameplay,1,entertainment (1),youth_life (1),1,1.0
+1667,1667_jam_cameo_cartoon_basketball,1,children (1),work (1),1,1.0
+1648,1648_screenwriter_blood_sequels_films,2,nature (2),songs about social relationships (1),2,1.0
+1642,1642_goalscorer_scored_goals_scoring,1,work (1),youth_life (1),1,1.0
+1637,1637_donkey_fairy_godmother_dragon,1,home_and_childhood (1),youth_life (1),1,1.0
+1591,1591_musician_songs_singers_album,1,worry (1),youth_life (1),1,1.0
+1531,1531_albums_concert_toured_band,2,home_and_childhood (1),work (1),2,1.0
+1512,1512_draft_undrafted_deadline_eligibility,1,songs about social relationships (1),youth_life (1),1,1.0
+1499,1499_coronavirus_diagnosed_positive_vaccinated,1,home_and_childhood (1),youth_life (1),1,1.0
+1477,1477_smartwatch_watches_smartwatches_apple,3,entertainment (1),youth_life (3),3,1.0
+1465,1465_twins_brothers_1950s_1960s,1,youth_life (1),songs about social relationships (1),1,1.0
+1462,1462_billionaire_lawsuit_founder_shares,1,worry (1),entertainment (1),1,1.0
+1460,1460_aunt_uncle_breakfast_mammy,7,songs about social relationships (2),youth_life (4),7,1.0
+571,571_lion_wardrobe_witch_chronicles,1,songs about social relationships (1),youth_life (1),1,1.0
+564,564_synthesizers_synthesizer_techno_synth,1,songs about social relationships (1),entertainment (1),1,1.0
+536,536_islands_archipelagos_archipelago_pacific,1,entertainment (1),work (1),1,1.0
+525,525_famine_famines_genocide_starvation,1,songs about social relationships (1),youth_life (1),1,1.0
+504,504_dubbed_dub_dubbing_dubs,3,songs about social relationships (1),youth_life (2),3,1.0
+1446,1446_happiness_wellbeing_unhappiness_happier,1,worry (1),youth_life (1),1,1.0
+1433,1433_paintings_painting_artwork_cans,1,songs about social relationships (1),youth_life (1),1,1.0
+1400,1400_snaps_snap_messaging_sharing,1,nature (1),songs about social relationships (1),1,1.0
+1376,1376_jagged_albums_songwriter_pill,1,work (1),entertainment (1),1,1.0
+1366,1366_data_datasets_analytics_databases,2,entertainment (1),worry (1),2,1.0
+1361,1361_hound_detective_hounds_bbc,1,home_and_childhood (1),youth_life (1),1,1.0
+1349,1349_howl_poetry_poet_poems,1,nature (1),youth_life (1),1,1.0
+1335,1335_731_civilians_plague_pathogens,1,songs about social relationships (1),youth_life (1),1,1.0
+1332,1332_goalkeeping_premiership_goalkeeper_arsenal,1,songs about social relationships (1),work (1),1,1.0
+1323,1323_sheikh_prince_sultan_heir,4,youth_life (1),entertainment (3),4,1.0
+702,702_swamp_comics_comic_sting,1,entertainment (1),youth_life (1),1,1.0
+691,691_ups_deliveries_logistics_delivery,1,home_and_childhood (1),youth_life (1),1,1.0
+642,642_albums_singer_singers_songwriter,1,work (1),worry (1),1,1.0
+627,627_labour_children_labor_poverty,2,children (1),entertainment (2),2,1.0
+598,598_sitcom_woody_cast_primetime,1,nature (1),youth_life (1),1,1.0
+1232,1232_conferences_talks_presentations_livestreams,1,marriage (1),entertainment (1),1,1.0
+1214,1214_newscast_reporters_reporter_journalism,1,youth_life (1),songs about social relationships (1),1,1.0
+1195,1195_mac_office_os_versions,2,nature (1),youth_life (2),2,1.0
+1172,1172_attacks_botnet_firewalls_exploits,1,children (1),youth_life (1),1,1.0
+1158,1158_devices_pairing_paired_protocol,1,entertainment (1),nature (1),1,1.0
+1136,1136_restaurants_restaurant_chefs_culinary,1,worry (1),entertainment (1),1,1.0
+1128,1128_languages_multilingual_language_lingua,2,worry (1),entertainment (1),2,1.0
+1082,1082_robots_robot_robotic_robotics,1,work (1),youth_life (1),1,1.0
+1072,1072_resuscitation_defibrillation_defibrillator_cardiopulmonary,1,home_and_childhood (1),worry (1),1,1.0
+1041,1041_torturing_strangled_stabbing_murdered,1,children (1),youth_life (1),1,1.0
+799,799_prix_motorsport_racing_motorsports,3,children (1),entertainment (2),3,1.0
+797,797_stripes_jack_bands_band,2,youth_life (2),nature (2),2,1.0
+773,773_anthrax_spores_assays_contaminated,1,worry (1),youth_life (1),1,1.0
+767,767_algorithm_algorithms_paths_traversal,1,home_and_childhood (1),youth_life (1),1,1.0
+738,738_barangays_barangay_municipalities_metropolitan,1,nature (1),entertainment (1),1,1.0
+734,734_executives_stockholders_accounting_shareholders,1,home_and_childhood (1),work (1),1,1.0
+713,713_healthcare_insurance_health_hospitals,1,marriage (1),youth_life (1),1,1.0
+708,708_piazza_opera_tenor_bohème,1,nature (1),songs about social relationships (1),1,1.0
+1012,1012_violinist_violin_violins_albums,1,marriage (1),entertainment (1),1,1.0
+1004,1004_chocolate_factory_screenplay_wilder,1,entertainment (1),songs about social relationships (1),1,1.0
+989,989_cook_voyage_voyages_sailed,7,entertainment (2),youth_life (4),7,1.0
+957,957_oz_wizard_1939_wicked,1,work (1),entertainment (1),1,1.0
+937,937_braking_transmissions_brakes_automatic,1,work (1),youth_life (1),1,1.0
+927,927_pirate_privateer_bonnet_pirates,1,children (1),entertainment (1),1,1.0
+925,925_stones_stone_guitarist_guitarists,5,songs about social relationships (2),youth_life (3),5,1.0
+896,896_airlines_airline_pan_flights,3,worry (1),youth_life (2),3,1.0
+880,880_coca_cocaine_tobacco_cola,1,home_and_childhood (1),nature (1),1,1.0
+877,877_stratosphere_meteorological_stratospheric_climatic,3,nature (1),entertainment (1),3,1.0
+860,860_pastor_pastors_megachurch_evangelical,2,children (1),worry (1),2,1.0
+840,840_airline_airlines_seats_seating,2,marriage (1),work (2),2,1.0
+811,811_sizes_paper_sheet_sheets,1,youth_life (1),nature (1),1,1.0
+2367,2367_critical_thinking_reasoned_reflective,1,songs about social relationships (1),entertainment (1),1,1.0
+2344,2344_wee_pee_cameo_cameos,1,work (1),entertainment (1),1,1.0
+2326,2326_spawn_disowns_destroys_shapeshift,1,home_and_childhood (1),youth_life (1),1,1.0
+2325,2325_risqué_bath_erotica_insider,1,children (1),entertainment (1),1,1.0
+2262,2262_genetics_genetic_heredity_traits,1,youth_life (1),songs about social relationships (1),1,1.0
+121,121_earthquake_earthquakes_tsunami_tsunamis,1,entertainment (1),songs about social relationships (1),1,1.0
+119,119_laden_jihadi_mujahideen_jihadis,1,songs about social relationships (1),youth_life (1),1,1.0
+103,103_climber_climbers_mountaineering_climb,1,home_and_childhood (1),nature (1),1,1.0
+91,91_wickets_batsman_cricketer_wicket,1,worry (1),entertainment (1),1,1.0
+83,83_marvel_spider_marvels_avenger,1,entertainment (1),youth_life (1),1,1.0
+59,59_airport_airports_airlines_airline,1,entertainment (1),youth_life (1),1,1.0
+57,57_band_frontman_bassist_vocalist,1,youth_life (1),entertainment (1),1,1.0
+33,33_banks_banking_bank_mortgages,1,home_and_childhood (1),entertainment (1),1,1.0
+0,0_goalscorer_scored_goals_goal,6,children (2),youth_life (6),6,1.0
+1813,1813_honeys_honey_honeydew_bees,8,marriage (3),youth_life (3),9,0.8888888888888888
+1018,1018_ninja_ninjas_anime_kai,7,entertainment (2),nature (2),8,0.875
+1453,1453_campaigned_politician_governor_long,6,home_and_childhood (2),youth_life (3),7,0.8571428571428571
+1211,1211_sequels_ash_trilogy_evil,5,entertainment (2),youth_life (2),6,0.8333333333333334
+1267,1267_doomsday_sequel_gameplay_multiplayer,4,work (2),entertainment (3),5,0.8
+522,522_fertility_overpopulation_childbearing_adoptions,4,children (3),work (2),5,0.8
+1402,1402_stem_disciplines_majors_degree,4,children (2),youth_life (2),5,0.8
+1014,1014_nails_albums_album_band,4,songs about social relationships (1),youth_life (2),5,0.8
+839,839_fastest_racing_mph_speed,16,home_and_childhood (8),youth_life (10),20,0.8
+1646,1646_catch_22_circumstance_novel,12,entertainment (6),youth_life (10),15,0.8
+1416,1416_wells_literature_novels_writer,4,nature (3),work (2),5,0.8
+2243,2243_buried_cemetery_died_funeral,4,worry (2),entertainment (2),5,0.8
+1695,1695_sugar_sugars_sugarcane_glucose,4,entertainment (2),youth_life (3),5,0.8
+178,178_doctor_doctors_dr_actor,7,home_and_childhood (4),youth_life (6),9,0.7777777777777778
+561,561_laundering_banking_trafficking_smuggling,3,songs about social relationships (2),youth_life (1),4,0.75
+1185,1185_sonic_hedgehog_supersonic_tails,3,home_and_childhood (2),nature (2),4,0.75
+572,572_prix_qualifying_podium_laps,3,entertainment (2),youth_life (2),4,0.75
+1944,1944_pylori_gastric_gastritis_gastrointestinal,3,songs about social relationships (2),entertainment (1),4,0.75
+2114,2114_tower_towers_tallest_1889,3,entertainment (1),youth_life (2),4,0.75
+479,479_judge_judges_courtroom_court,3,songs about social relationships (2),youth_life (2),4,0.75
+487,487_oblast_soviet_yuri_grandmother,3,worry (2),youth_life (3),4,0.75
+369,369_novel_scout_rye_nonfiction,3,work (1),youth_life (1),4,0.75
+651,651_voiced_voice_voices_voiceover,3,work (2),songs about social relationships (2),4,0.75
+731,731_sake_rice_liquor_brewing,3,home_and_childhood (2),songs about social relationships (1),4,0.75
+1606,1606_ibn_folktales_tales_literature,9,home_and_childhood (6),youth_life (6),12,0.75
+1243,1243_heterochromia_pigmentation_pigment_pigments,3,songs about social relationships (2),worry (2),4,0.75
+1502,1502_rooms_room_palace_furnishings,10,entertainment (3),youth_life (4),14,0.7142857142857143
+213,213_showrunner_episode_showrunners_episodes,10,home_and_childhood (5),youth_life (7),14,0.7142857142857143
+918,918_hemp_cannabis_textiles_cultivated,5,home_and_childhood (2),marriage (3),7,0.7142857142857143
+1747,1747_moss_quarterback_cornerback_punts,5,worry (2),youth_life (2),7,0.7142857142857143
+1237,1237_milk_milkshake_mayor_foster,34,children (7),youth_life (23),48,0.7083333333333334
+956,956_patients_inpatients_physicians_physician,9,marriage (4),youth_life (4),13,0.6923076923076923
+1013,1013_law_jurisprudence_judicial_statutes,20,marriage (13),youth_life (16),29,0.6896551724137931
+810,810_butter_gluten_flour_glutenin,17,children (4),youth_life (11),25,0.68
+1650,1650_uniforms_uniformed_berets_beret,6,work (3),entertainment (3),9,0.6666666666666666
+454,454_currencies_currency_monetary_dollar,4,marriage (1),entertainment (3),6,0.6666666666666666
+1538,1538_bridges_bridge_viaducts_arches,4,youth_life (2),entertainment (2),6,0.6666666666666666
+2374,2374_entrances_subterranean_tunnel_stairs,6,marriage (3),youth_life (3),9,0.6666666666666666
+192,192_polygamous_polygamy_polyamory_polygamists,4,marriage (2),youth_life (2),6,0.6666666666666666
+1986,1986_sour_songwriter_grungy_debut,2,home_and_childhood (1),youth_life (1),3,0.6666666666666666
+2005,2005_languages_language_multilingual_soviet,2,home_and_childhood (1),entertainment (2),3,0.6666666666666666
+298,298_eastern_daylight_clocks_noon,4,entertainment (1),youth_life (1),6,0.6666666666666666
+2172,2172_home_sequels_sequel_screenplays,6,work (2),entertainment (3),9,0.6666666666666666
+2108,2108_wu_han_tung_qi,6,nature (3),youth_life (3),9,0.6666666666666666
+2154,2154_studios_lions_acquisitions_paramount,2,entertainment (1),songs about social relationships (1),3,0.6666666666666666
+1268,1268_afar_militias_ceasefire_humanitarian,2,entertainment (1),youth_life (1),3,0.6666666666666666
+970,970_dome_missiles_missile_protects,2,work (2),children (2),3,0.6666666666666666
+1581,1581_mix_albums_little_remix,2,children (1),youth_life (2),3,0.6666666666666666
+272,272_heraldic_heraldry_gules_arms,10,songs about social relationships (5),youth_life (6),15,0.6666666666666666
+248,248_species_wildlife_fauna_birds,4,nature (2),youth_life (2),6,0.6666666666666666
+1954,1954_barrow_barrows_murdered_murders,4,nature (3),entertainment (2),6,0.6666666666666666
+1129,1129_espionage_spying_spy_informant,2,marriage (1),home_and_childhood (2),3,0.6666666666666666
+1059,1059_blinding_heartless_lights_song,2,nature (1),youth_life (1),3,0.6666666666666666
+1869,1869_slender_skinny_creepypastas_creepypasta,25,work (7),youth_life (14),40,0.625
+1708,1708_scream_sequels_screenwriter_sequel,5,home_and_childhood (2),songs about social relationships (2),8,0.625
+1028,1028_probability_probabilities_doors_car,10,children (4),entertainment (5),16,0.625
+2045,2045_groceries_restaurants_restaurant_taxicab,5,work (2),entertainment (2),8,0.625
+1764,1764_microseconds_timestamps_clocks_epoch,8,worry (2),youth_life (6),13,0.6153846153846154
+1516,1516_microwaves_microwave_oven_ovens,8,work (3),youth_life (3),13,0.6153846153846154
+1700,1700_saints_row_stadia_games,8,entertainment (2),youth_life (4),13,0.6153846153846154
+1394,1394_brothers_nick_band_songs,14,home_and_childhood (7),youth_life (10),23,0.6086956521739131
+673,673_wage_wages_minimum_hourly,3,children (1),songs about social relationships (2),5,0.6
+2259,2259_easter_holiday_celebrated_feasts,3,work (1),nature (1),5,0.6
+416,416_anesthesiologist_anatomy_neurosurgery_surgeon,21,marriage (6),youth_life (18),35,0.6
+2105,2105_sailed_seaworthy_boat_vessel,6,work (4),entertainment (5),10,0.6
+1517,1517_cranberries_concert_albums_album,3,nature (2),youth_life (2),5,0.6
+1100,1100_hill_silent_sequel_remake,10,marriage (4),youth_life (8),17,0.5882352941176471
+1550,1550_dew_cola_flavors_soda,10,work (4),youth_life (5),17,0.5882352941176471
+1302,1302_famine_crops_agrarian_agricultural,10,work (4),work (4),17,0.5882352941176471
+1755,1755_loaf_meat_duet_duets,14,songs about social relationships (4),entertainment (4),24,0.5833333333333334
+1596,1596_sky_gaming_gameplay_gamer,4,work (2),youth_life (3),7,0.5714285714285714
+1338,1338_eggs_egg_yolks_yolk,8,home_and_childhood (2),youth_life (4),14,0.5714285714285714
+2275,2275_irrigation_sea_waters_salinity,25,nature (9),youth_life (12),44,0.5681818181818182
+2129,2129_fish_cannibalism_tortured_murders,17,marriage (5),youth_life (8),30,0.5666666666666667
+1449,1449_bear_robin_bears_teddy,13,children (10),youth_life (11),23,0.5652173913043478
+938,938_ford_presidency_presidential_presidents,5,youth_life (2),youth_life (2),9,0.5555555555555556
+2192,2192_sneakers_footwear_shoes_sportswear,6,entertainment (2),youth_life (4),11,0.5454545454545454
+1353,1353_cherry_blossom_cherries_blossoms,14,marriage (3),youth_life (9),26,0.5384615384615384
+870,870_roof_prosecution_defendants_sentencing,7,nature (2),entertainment (2),13,0.5384615384615384
+1528,1528_halo_chief_343_master,16,entertainment (5),youth_life (8),30,0.5333333333333333
+1492,1492_attractiveness_aesthetics_beauty_aesthetic,9,home_and_childhood (4),youth_life (5),17,0.5294117647058824
+2205,2205_bow_actress_1932_laurels,16,work (4),youth_life (7),31,0.5161290322580645
+334,334_boulevard_celebrity_fame_celebrities,21,entertainment (5),youth_life (14),41,0.5121951219512195
+1756,1756_horse_horses_cavalry_rode,67,entertainment (20),youth_life (45),133,0.5037593984962406
+2153,2153_bliss_ambient_stages_albums,1,home_and_childhood (1),marriage (1),2,0.5
+177,177_dementia_dementias_neurodegenerative_parkinsonism,5,work (3),youth_life (3),10,0.5
+205,205_isotopes_isotope_elements_neutron,1,songs about social relationships (1),entertainment (1),2,0.5
+2125,2125_libel_celebrity_reportedly_scandals,2,marriage (2),entertainment (1),4,0.5
+1804,1804_watches_wristwatches_wristwatch_watchmaker,1,songs about social relationships (1),youth_life (1),2,0.5
+1799,1799_serve_serving_volley_frontcourt,1,songs about social relationships (1),work (1),2,0.5
+349,349_kiss_toured_concerts_tour,4,marriage (3),youth_life (4),8,0.5
+1508,1508_mansion_mansions_estate_residence,3,home_and_childhood (3),youth_life (3),6,0.5
+1507,1507_consciousness_conscious_unconscious_perceive,1,work (1),entertainment (1),2,0.5
+527,527_vertigo_scenes_film_screenplay,2,work (1),nature (1),4,0.5
+549,549_451_writer_literature_writers,1,marriage (1),youth_life (1),2,0.5
+1405,1405_tether_treasuries_exchanges_cryptocurrencies,1,songs about social relationships (1),youth_life (1),2,0.5
+1173,1173_bridges_bridge_infantry_bridged,1,work (1),entertainment (1),2,0.5
+640,640_defamation_lawsuit_sued_libel,5,worry (2),youth_life (4),10,0.5
+657,657_cryptography_encryption_cryptosystems_cryptosystem,1,home_and_childhood (1),nature (1),2,0.5
+669,669_epistemological_epistemic_epistemology_epistemologists,1,work (1),entertainment (1),2,0.5
+1281,1281_tributaries_tributary_headwaters_river,3,marriage (1),youth_life (2),6,0.5
+520,520_spice_concert_girls_spicy,1,songs about social relationships (1),entertainment (1),2,0.5
+1963,1963_garter_knighted_royal_knighthood,1,marriage (1),work (1),2,0.5
+373,373_satyagraha_revolt_rebellion_salt,1,entertainment (1),songs about social relationships (1),2,0.5
+1440,1440_strings_theories_string_theory,1,youth_life (1),entertainment (1),2,0.5
+519,519_chains_albums_album_toured,1,youth_life (1),entertainment (1),2,0.5
+1255,1255_pseudonym_masked_jailed_prisoner,1,youth_life (1),work (1),2,0.5
+1119,1119_proud_boys_protests_protesters,22,youth_life (5),youth_life (11),44,0.5
+1043,1043_cloud_clouds_azure_virtualization,2,children (1),entertainment (1),4,0.5
+996,996_tributaries_tributary_river_rivers,1,home_and_childhood (1),youth_life (1),2,0.5
+955,955_pearls_pearl_pearling_oysters,2,home_and_childhood (1),entertainment (1),4,0.5
+999,999_rescuers_rescuer_survivors_rescue,10,entertainment (2),youth_life (5),20,0.5
+715,715_paleolithic_neolithic_archaeological_prehistory,1,work (1),songs about social relationships (1),2,0.5
+1091,1091_pound_poet_poetry_poems,3,marriage (2),work (1),6,0.5
+792,792_perjury_misconduct_impeachment_allegations,4,worry (2),youth_life (3),8,0.5
+859,859_toured_concert_début_tour,1,nature (1),work (1),2,0.5
+2340,2340_tower_towers_elevators_elevator,2,youth_life (1),work (1),4,0.5
+2360,2360_toured_concert_concerts_grease,1,youth_life (1),songs about social relationships (1),2,0.5
+824,824_gang_gangs_comedies_productions,1,work (1),entertainment (1),2,0.5
+2291,2291_offspring_albums_album_band,1,home_and_childhood (1),youth_life (1),2,0.5
+2292,2292_guards_defensive_guard_basketball,1,work (1),entertainment (1),2,0.5
+108,108_swift_songwriting_songwriter_songwriters,3,nature (2),work (1),6,0.5
+111,111_flags_flag_flagpole_commonwealth,1,marriage (1),youth_life (1),2,0.5
+136,136_jerseys_uniforms_49ers_colors,2,marriage (1),entertainment (2),4,0.5
+2145,2145_wastes_waste_disposal_recycling,2,marriage (2),entertainment (1),4,0.5
+2170,2170_fighter_arcade_street_arcades,1,nature (1),youth_life (1),2,0.5
+208,208_frescoes_chapel_pope_basilica,1,worry (1),entertainment (1),2,0.5
+2222,2222_retailer_store_sales_shop,6,songs about social relationships (3),youth_life (6),12,0.5
+1900,1900_marvel_marvels_superhero_superheroes,1,home_and_childhood (1),youth_life (1),2,0.5
+1910,1910_puck_goalie_hockey_capitals,2,work (2),youth_life (2),4,0.5
+1886,1886_pianos_piano_pedals_pianists,1,marriage (1),youth_life (1),2,0.5
+238,238_protesting_activism_protests_protest,1,entertainment (1),work (1),2,0.5
+457,457_sesame_puppets_puppeteer_puppet,1,entertainment (1),youth_life (1),2,0.5
+1710,1710_peat_peatlands_peatland_wetlands,2,youth_life (1),nature (1),4,0.5
+1819,1819_javelin_athlete_badminton_olympic,4,work (1),entertainment (2),8,0.5
+1847,1847_guitars_guitar_fretboard_frets,1,work (1),youth_life (1),2,0.5
+350,350_holiday_celebrates_holidays_celebrated,7,home_and_childhood (3),youth_life (3),14,0.5
+1677,1677_zombie_finale_survivor_hilltop,1,songs about social relationships (1),work (1),2,0.5
+1679,1679_swan_swans_epistemic_theory,2,home_and_childhood (1),marriage (1),4,0.5
+426,426_stooge_moe_curly_comedies,1,entertainment (1),youth_life (1),2,0.5
+2060,2060_spaceflight_military_spaceflights_spacecraft,1,work (1),youth_life (1),2,0.5
+277,277_branch_fires_fired_deaths,1,work (1),youth_life (1),2,0.5
+1822,1822_trail_trails_overland_railroad,1,songs about social relationships (1),youth_life (1),2,0.5
+1448,1448_airplay_tv_apple_televisions,14,home_and_childhood (6),youth_life (9),29,0.4827586206896552
+415,415_deforestation_reforestation_forestry_forests,32,nature (8),youth_life (19),67,0.47761194029850745
+1388,1388_rapper_tribe_rap_tip,9,work (3),entertainment (4),19,0.47368421052631576
+1053,1053_bird_storm_star_rebounds,17,worry (8),nature (8),36,0.4722222222222222
+1623,1623_reliance_shareholders_shareholder_chairman,5,nature (2),youth_life (3),11,0.45454545454545453
+1597,1597_brewery_beers_breweries_tents,35,marriage (8),entertainment (16),77,0.45454545454545453
+2053,2053_concert_concerts_tour_theater,4,home_and_childhood (1),youth_life (3),9,0.4444444444444444
+231,231_bighorn_1876_bull_elk,4,entertainment (1),youth_life (3),9,0.4444444444444444
+1877,1877_zombie_walkers_zombies_walking,4,work (1),youth_life (3),9,0.4444444444444444
+1297,1297_hello_greeting_cat_cuteness,10,entertainment (4),youth_life (7),23,0.43478260869565216
+450,450_bear_bears_grizzly_predators,13,children (6),youth_life (11),30,0.43333333333333335
+1670,1670_remixes_pet_remixed_remix,3,youth_life (1),youth_life (2),7,0.42857142857142855
+2,2_married_divorced_couple_remarried,3,home_and_childhood (1),youth_life (3),7,0.42857142857142855
+646,646_boots_sequels_sequel_premiered,8,home_and_childhood (2),youth_life (7),19,0.42105263157894735
+1912,1912_mounds_mound_excavations_prehistoric,2,songs about social relationships (1),youth_life (1),5,0.4
+2048,2048_biblical_patriarch_prophethood_genesis,2,children (1),work (1),5,0.4
+1750,1750_cartoonist_comic_strips_cartoon,2,songs about social relationships (1),entertainment (1),5,0.4
+1777,1777_boar_boars_pigs_pig,4,nature (3),entertainment (2),10,0.4
+1762,1762_hill_gibbons_vocalist_rock,2,entertainment (2),youth_life (2),5,0.4
+303,303_fleet_1797_sailed_fleets,2,entertainment (1),youth_life (2),5,0.4
+967,967_forested_vegetation_conifers_forests,10,nature (3),youth_life (7),25,0.4
+775,775_seo_searches_webmaster_webmasters,2,entertainment (2),youth_life (2),5,0.4
+812,812_baker_divorced_remarried_stepfather,2,marriage (2),youth_life (2),5,0.4
+515,515_ribbons_ribbon_gallantry_medals,6,home_and_childhood (2),youth_life (3),15,0.4
+647,647_novels_novel_writer_nonfiction,2,worry (1),youth_life (1),5,0.4
+1409,1409_missionaries_charity_nuns_orphanages,2,marriage (1),youth_life (2),5,0.4
+1295,1295_candidates_candidate_minister_election,2,songs about social relationships (2),youth_life (2),5,0.4
+425,425_jazz_saxophonist_trumpeter_saxophone,2,work (1),youth_life (1),5,0.4
+1843,1843_rivers_celebrity_housewives_comedian,14,marriage (4),entertainment (11),37,0.3783783783783784
+1467,1467_mouse_mice_cursor_joystick,9,nature (3),nature (3),24,0.375
+741,741_airing_adult_swim_aqua,8,songs about social relationships (3),work (3),22,0.36363636363636365
+2163,2163_sausage_sausages_bun_chili,4,children (1),songs about social relationships (2),11,0.36363636363636365
+1863,1863_rap_rock_album_band,33,entertainment (13),youth_life (21),91,0.3626373626373626
+1513,1513_redheads_redhead_reddish_ginger,11,home_and_childhood (3),youth_life (8),31,0.3548387096774194
+63,63_breeds_terrier_terriers_shepherd,1,songs about social relationships (1),youth_life (1),3,0.3333333333333333
+2306,2306_bell_cliffhanger_saved_cast,1,songs about social relationships (1),entertainment (1),3,0.3333333333333333
+804,804_sitcom_cast_cartoons_cartoon,1,work (1),youth_life (1),3,0.3333333333333333
+6,6_rebounds_harden_assists_scoring,1,youth_life (1),nature (1),3,0.3333333333333333
+2329,2329_soldering_boards_drilling_soldered,1,work (1),youth_life (1),3,0.3333333333333333
+668,668_income_poverty_median_households,1,work (1),songs about social relationships (1),3,0.3333333333333333
+565,565_sprinter_bolt_sprinters_olympic,1,entertainment (1),youth_life (1),3,0.3333333333333333
+551,551_dances_dance_dancers_traditional,5,nature (1),entertainment (4),15,0.3333333333333333
+626,626_1783_minister_peerage_ministers,1,youth_life (1),songs about social relationships (1),3,0.3333333333333333
+606,606_sponsors_sponsorship_sponsor_sponsorships,3,worry (1),entertainment (1),9,0.3333333333333333
+2227,2227_beetle_beetles_convertible_fenders,1,nature (1),entertainment (1),3,0.3333333333333333
+2209,2209_midnight_noon_midday_clock,3,songs about social relationships (2),work (2),9,0.3333333333333333
+2230,2230_rush_bands_rock_zeppelin,1,entertainment (1),songs about social relationships (1),3,0.3333333333333333
+222,222_beach_drums_albums_songs,1,nature (1),youth_life (1),3,0.3333333333333333
+299,299_numerals_numeral_numbers_numerology,1,marriage (1),youth_life (1),3,0.3333333333333333
+2141,2141_feeds_syndication_feed_subscribing,1,songs about social relationships (1),youth_life (1),3,0.3333333333333333
+1989,1989_celebrity_spinoffs_sisters_rob,2,home_and_childhood (1),youth_life (1),6,0.3333333333333333
+1808,1808_sitcom_cast_bunch_spinoffs,1,youth_life (1),songs about social relationships (1),3,0.3333333333333333
+274,274_bee_sang_singer_songwriter,1,marriage (1),nature (1),3,0.3333333333333333
+785,785_karate_kung_martial_cobra,1,marriage (1),youth_life (1),3,0.3333333333333333
+1181,1181_deer_hunter_filmmaking_screenplay,1,entertainment (1),nature (1),3,0.3333333333333333
+1733,1733_devil_demon_satan_soul,2,marriage (1),songs about social relationships (1),6,0.3333333333333333
+1919,1919_racing_eliminated_laps_motorsports,1,work (1),youth_life (1),3,0.3333333333333333
+291,291_peppers_chili_funk_flea,1,youth_life (1),entertainment (1),3,0.3333333333333333
+1770,1770_bugs_insects_insecticides_pest,10,children (2),youth_life (8),31,0.3225806451612903
+2322,2322_moon_drummer_drums_drummers,7,entertainment (3),youth_life (5),22,0.3181818181818182
+1874,1874_mosque_synagogue_temple_synagogues,6,marriage (3),youth_life (5),19,0.3157894736842105
+332,332_tabby_cat_feline_cats,6,nature (3),entertainment (4),19,0.3157894736842105
+1476,1476_evil_eye_gaze_eyes,12,marriage (6),youth_life (8),38,0.3157894736842105
+1790,1790_cents_coins_monetary_shillings,4,nature (3),youth_life (3),13,0.3076923076923077
+506,506_soprano_mafia_joey_carmine,8,worry (4),work (5),26,0.3076923076923077
+1319,1319_waits_musician_singer_singers,3,worry (1),youth_life (2),10,0.3
+2190,2190_wiggle_band_entertainers_concert,5,home_and_childhood (2),work (3),17,0.29411764705882354
+1134,1134_bell_telephone_telephones_inventor,2,work (2),entertainment (1),7,0.2857142857142857
+1097,1097_priest_demonic_priestess_demon,2,songs about social relationships (1),worry (1),7,0.2857142857142857
+1003,1003_motocross_motorcycle_stunt_bike,2,nature (1),entertainment (2),7,0.2857142857142857
+1309,1309_twilight_episodes_supernatural_zone,4,work (2),youth_life (3),14,0.2857142857142857
+992,992_linden_lab_copyright_token,6,worry (5),youth_life (6),21,0.2857142857142857
+2043,2043_broadway_musicals_theatre_cat,2,home_and_childhood (1),youth_life (2),7,0.2857142857142857
+2039,2039_fed_inflation_monetary_financial,2,songs about social relationships (2),home_and_childhood (1),7,0.2857142857142857
+396,396_hobbit_hobbits_shire_literature,2,nature (2),youth_life (2),7,0.2857142857142857
+446,446_slavery_revolution_slaves_revolt,3,marriage (2),songs about social relationships (3),11,0.2727272727272727
+1547,1547_restaurants_restaurant_franchisees_chick,1,worry (1),youth_life (1),4,0.25
+1558,1558_anime_cartoon_cartoons_airing,1,home_and_childhood (1),youth_life (1),4,0.25
+271,271_presidency_populist_presidential_candidate,1,youth_life (1),entertainment (1),4,0.25
+2174,2174_muddy_harmonica_blues_albums,1,youth_life (1),songs about social relationships (1),4,0.25
+236,236_euthanasia_suicide_legalised_suicides,1,children (1),youth_life (1),4,0.25
+1809,1809_park_parks_parking_central,1,marriage (1),entertainment (1),4,0.25
+1627,1627_slash_slashes_slashed_backslash,1,work (1),nature (1),4,0.25
+2361,2361_famine_potatoes_potato_hunger,1,entertainment (1),youth_life (1),4,0.25
+1083,1083_tanks_tank_partisan_ideological,2,nature (1),youth_life (2),8,0.25
+915,915_sparrow_pirates_pirate_privateer,2,nature (2),youth_life (1),8,0.25
+2312,2312_painting_paintings_painter_paint,2,marriage (1),youth_life (1),8,0.25
+954,954_singer_songwriter_albums_musician,1,marriage (1),worry (1),4,0.25
+107,107_anthrax_slayer_thrash_bands,10,nature (5),youth_life (9),40,0.25
+1468,1468_hook_jack_crocodile_pan,1,entertainment (1),youth_life (1),4,0.25
+1225,1225_bean_teddy_episodes_sitcom,10,children (4),entertainment (5),41,0.24390243902439024
+674,674_lambs_screenplay_thriller_silence,2,marriage (1),entertainment (1),9,0.2222222222222222
+1368,1368_writer_junkie_naked_writing,2,work (1),songs about social relationships (1),9,0.2222222222222222
+1022,1022_doll_dolls_toy_brand,2,entertainment (1),youth_life (1),9,0.2222222222222222
+441,441_woman_wonder_goddess_feminist,8,marriage (3),entertainment (4),36,0.2222222222222222
+1978,1978_prenuptial_agreements_marital_marriage,2,marriage (2),youth_life (2),10,0.2
+1278,1278_rainbow_rainbows_violet_colours,2,nature (1),youth_life (2),12,0.16666666666666666
+335,335_trilogy_remastered_gods_editions,1,entertainment (1),youth_life (1),6,0.16666666666666666
+1956,1956_ashes_wickets_cricket_innings,1,marriage (1),worry (1),6,0.16666666666666666
+363,363_soil_soils_fertilizers_fertilizer,4,worry (2),youth_life (3),25,0.16
+1630,1630_nomadic_deserts_tribes_desert,1,children (1),songs about social relationships (1),7,0.14285714285714285
+472,472_traditional_dhoti_sari_dresses,1,marriage (1),youth_life (1),7,0.14285714285714285
+1132,1132_burning_burners_organizers_attendees,1,youth_life (1),entertainment (1),7,0.14285714285714285
+808,808_golfer_golfers_woods_golf,1,marriage (1),nature (1),7,0.14285714285714285
+1301,1301_compass_compasses_magnetometers_geomagnetic,1,songs about social relationships (1),entertainment (1),10,0.1
+84,84_tennis_quarterfinal_semifinals_tournaments,1,work (1),songs about social relationships (1),10,0.1
+1758,1758_noblewomen_empress_maids_governesses,3,nature (1),songs about social relationships (2),31,0.0967741935483871
+2123,2123_strips_circular_strip_folds,2,children (2),youth_life (1),22,0.09090909090909091
