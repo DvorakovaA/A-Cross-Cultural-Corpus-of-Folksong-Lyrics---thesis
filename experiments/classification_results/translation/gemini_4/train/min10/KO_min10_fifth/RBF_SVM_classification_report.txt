@@ -1,0 +1,97 @@
+Model: RBF_SVM
+
+Fold 1:
+                        precision    recall  f1-score   support
+
+Entertainment_children       0.34      0.70      0.45        46
+       Lament_eosayong       0.25      0.43      0.31        58
+         Lament_lament       0.49      0.58      0.53       115
+       Lullaby_lullaby       0.75      0.77      0.76       134
+        Ritual_funeral       0.28      0.53      0.37       117
+     Work_agricultural       0.85      0.39      0.54       732
+          Work_artisan       0.64      0.70      0.67       145
+     Work_construction       0.54      0.65      0.59        93
+          Work_fishing       0.25      0.51      0.34        63
+          etc_minstrel       0.23      0.61      0.34        49
+
+              accuracy                           0.52      1552
+             macro avg       0.46      0.59      0.49      1552
+          weighted avg       0.65      0.52      0.53      1552
+
+
+Fold 2:
+                        precision    recall  f1-score   support
+
+Entertainment_children       0.38      0.57      0.45        46
+       Lament_eosayong       0.21      0.34      0.26        58
+         Lament_lament       0.47      0.50      0.49       115
+       Lullaby_lullaby       0.70      0.72      0.71       134
+        Ritual_funeral       0.27      0.49      0.35       117
+     Work_agricultural       0.81      0.44      0.57       732
+          Work_artisan       0.67      0.66      0.66       145
+     Work_construction       0.44      0.54      0.48        93
+          Work_fishing       0.30      0.62      0.41        63
+          etc_minstrel       0.24      0.65      0.35        49
+
+              accuracy                           0.51      1552
+             macro avg       0.45      0.55      0.47      1552
+          weighted avg       0.63      0.51      0.53      1552
+
+
+Fold 3:
+                        precision    recall  f1-score   support
+
+Entertainment_children       0.39      0.49      0.43        45
+       Lament_eosayong       0.21      0.32      0.25        59
+         Lament_lament       0.39      0.50      0.44       116
+       Lullaby_lullaby       0.66      0.72      0.69       134
+        Ritual_funeral       0.24      0.40      0.30       117
+     Work_agricultural       0.79      0.40      0.53       732
+          Work_artisan       0.75      0.59      0.66       145
+     Work_construction       0.51      0.66      0.58        92
+          Work_fishing       0.24      0.60      0.35        63
+          etc_minstrel       0.21      0.63      0.31        49
+
+              accuracy                           0.48      1552
+             macro avg       0.44      0.53      0.45      1552
+          weighted avg       0.61      0.48      0.51      1552
+
+
+Fold 4:
+                        precision    recall  f1-score   support
+
+Entertainment_children       0.31      0.51      0.38        45
+       Lament_eosayong       0.25      0.36      0.29        59
+         Lament_lament       0.53      0.61      0.57       116
+       Lullaby_lullaby       0.74      0.72      0.73       133
+        Ritual_funeral       0.24      0.50      0.32       117
+     Work_agricultural       0.81      0.43      0.56       732
+          Work_artisan       0.67      0.65      0.66       145
+     Work_construction       0.48      0.55      0.51        92
+          Work_fishing       0.26      0.55      0.35        64
+          etc_minstrel       0.28      0.67      0.40        49
+
+              accuracy                           0.51      1552
+             macro avg       0.46      0.55      0.48      1552
+          weighted avg       0.63      0.51      0.53      1552
+
+
+Fold 5:
+                        precision    recall  f1-score   support
+
+Entertainment_children       0.41      0.71      0.52        45
+       Lament_eosayong       0.26      0.41      0.32        58
+         Lament_lament       0.49      0.61      0.54       116
+       Lullaby_lullaby       0.74      0.80      0.77       133
+        Ritual_funeral       0.24      0.45      0.31       118
+     Work_agricultural       0.81      0.42      0.55       732
+          Work_artisan       0.64      0.66      0.65       145
+     Work_construction       0.54      0.54      0.54        92
+          Work_fishing       0.24      0.53      0.33        64
+          etc_minstrel       0.24      0.53      0.33        49
+
+              accuracy                           0.51      1552
+             macro avg       0.46      0.57      0.49      1552
+          weighted avg       0.63      0.51      0.53      1552
+
+

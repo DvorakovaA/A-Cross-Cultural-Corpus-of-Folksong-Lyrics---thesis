@@ -1,0 +1,11 @@
+model,label,support,precision,recall,f1,confusion_rate,top_confused_with,top_confused_pct
+Linear_SVM,anti-marriage,9,0.0,0.0,0.0,1.0,children,0.7778
+Linear_SVM,birthday,15,0.0,0.0,0.0,1.0,wedding,0.4667
+Linear_SVM,christmas,5,0.0,0.0,0.0,1.0,children,0.8
+Linear_SVM,lullaby,8,0.0,0.0,0.0,1.0,children,0.625
+Linear_SVM,work,27,0.0,0.0,0.0,1.0,children,0.8519
+Linear_SVM,st_nicholas,10,0.0,0.0,0.0,1.0,children,0.6
+Linear_SVM,work_soldier,16,0.0,0.0,0.0,1.0,children,0.625
+Linear_SVM,work_sea,37,0.3158,0.1622,0.2143,0.8378,children,0.6757
+Linear_SVM,wedding,97,0.4143,0.5979,0.4895,0.4021,children,0.3814
+Linear_SVM,children,298,0.6564,0.7886,0.7165,0.2114,wedding,0.1711

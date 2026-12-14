@@ -1,0 +1,92 @@
+Model: Linear_SVM
+
+Fold 1:
+                                  precision    recall  f1-score   support
+
+                        children       0.55      0.59      0.57        37
+                   entertainment       0.37      0.44      0.40       107
+              home_and_childhood       0.60      0.07      0.13        41
+                        marriage       0.00      0.00      0.00        46
+                          nature       0.40      0.46      0.43        76
+songs about social relationships       0.47      0.61      0.53        80
+                            work       0.32      0.43      0.37        79
+                           worry       0.38      0.34      0.36        41
+                      youth_life       0.46      0.46      0.46       143
+
+                        accuracy                           0.42       650
+                       macro avg       0.39      0.38      0.36       650
+                    weighted avg       0.40      0.42      0.39       650
+
+
+Fold 2:
+                                  precision    recall  f1-score   support
+
+                        children       0.42      0.36      0.39        36
+                   entertainment       0.38      0.49      0.42       107
+              home_and_childhood       0.00      0.00      0.00        41
+                        marriage       0.25      0.02      0.04        47
+                          nature       0.32      0.33      0.33        75
+songs about social relationships       0.37      0.56      0.45        80
+                            work       0.42      0.47      0.44        79
+                           worry       0.32      0.17      0.22        42
+                      youth_life       0.36      0.42      0.39       143
+
+                        accuracy                           0.37       650
+                       macro avg       0.31      0.31      0.30       650
+                    weighted avg       0.34      0.37      0.34       650
+
+
+Fold 3:
+                                  precision    recall  f1-score   support
+
+                        children       0.49      0.47      0.48        36
+                   entertainment       0.38      0.53      0.45       107
+              home_and_childhood       0.00      0.00      0.00        42
+                        marriage       0.40      0.04      0.08        46
+                          nature       0.30      0.44      0.35        75
+songs about social relationships       0.44      0.56      0.49        80
+                            work       0.30      0.29      0.29        80
+                           worry       0.58      0.34      0.43        41
+                      youth_life       0.44      0.45      0.44       143
+
+                        accuracy                           0.39       650
+                       macro avg       0.37      0.35      0.34       650
+                    weighted avg       0.38      0.39      0.37       650
+
+
+Fold 4:
+                                  precision    recall  f1-score   support
+
+                        children       0.50      0.39      0.44        36
+                   entertainment       0.37      0.56      0.45       106
+              home_and_childhood       0.00      0.00      0.00        42
+                        marriage       0.00      0.00      0.00        46
+                          nature       0.36      0.47      0.41        76
+songs about social relationships       0.35      0.42      0.38        80
+                            work       0.34      0.34      0.34        80
+                           worry       0.29      0.27      0.28        41
+                      youth_life       0.45      0.47      0.46       143
+
+                        accuracy                           0.38       650
+                       macro avg       0.30      0.32      0.31       650
+                    weighted avg       0.33      0.38      0.35       650
+
+
+Fold 5:
+                                  precision    recall  f1-score   support
+
+                        children       0.54      0.42      0.47        36
+                   entertainment       0.36      0.53      0.43       106
+              home_and_childhood       0.00      0.00      0.00        42
+                        marriage       0.00      0.00      0.00        46
+                          nature       0.44      0.53      0.48        76
+songs about social relationships       0.43      0.57      0.49        80
+                            work       0.31      0.29      0.30        80
+                           worry       0.79      0.56      0.66        41
+                      youth_life       0.38      0.41      0.39       143
+
+                        accuracy                           0.40       650
+                       macro avg       0.36      0.37      0.36       650
+                    weighted avg       0.36      0.40      0.38       650
+
+
